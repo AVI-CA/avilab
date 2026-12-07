@@ -320,14 +320,6 @@ a:hover {
   color: var(--accent);
 }
 
-.pipeline-kicker {
-  margin: 0 0 8px;
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-faint);
-}
-
 .pipeline-status {
   margin: 0;
   font-size: 12px;

@@ -1,0 +1,108 @@
+# Notify IndexNow (Bing and supporting engines) about changed indexable HTML URLs.
+# Does not publish the site — GitHub Pages continues to publish from main.
+name: IndexNow
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      # Root HTML (index.html, privacy.html, terms.html, …)
+      - "*.html"
+      # Nested HTML (product pages, uk/*, guides, …)
+      - "**/*.html"
+      - "!.github/**"
+
+concurrency:
+  # One submission chain per commit; do not overlap duplicate runs for the same SHA.
+  group: indexnow-${{ github.sha }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    name: Submit changed URLs to IndexNow
+    runs-on: ubuntu-latest
+    # Skip automated bot noise if ever mirrored; still allow normal pushes.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+        with:
+          fetch-depth: 0
+
+      - name: Resolve commit range
+        id: range
+        run: |
+          set -euo pipefail
+          AFTER="${{ github.sha }}"
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [[ "$BEFORE" =~ ^0+$ ]]; then
+            # Fallback: previous commit on this ref when before is unavailable.
+            if git rev-parse --verify HEAD^ >/dev/null 2>&1; then
+              BEFORE="$(git rev-parse HEAD^)"
+            else
+              BEFORE=""
+            fi
+          fi
+          echo "before=$BEFORE" >> "$GITHUB_OUTPUT"
+          echo "after=$AFTER" >> "$GITHUB_OUTPUT"
+          echo "Commit range: ${BEFORE:-<none>} -> $AFTER"
+
+      - name: Detect indexable HTML changes
+        id: detect
+        run: |
+          set -euo pipefail
+          BEFORE="${{ steps.range.outputs.before }}"
+          AFTER="${{ steps.range.outputs.after }}"
+          if [ -z "$BEFORE" ]; then
+            echo "has_html=false" >> "$GITHUB_OUTPUT"
+            echo "No before SHA; skipping."
+            exit 0
+          fi
+          mapfile -t CHANGED < <(git diff --name-only "$BEFORE" "$AFTER" -- '*.html' || true)
+          HTML_INDEXABLE=0
+          for f in "${CHANGED[@]+"${CHANGED[@]}"}"; do
+            [ -n "$f" ] || continue
+            case "$f" in
+              404.html|uk/404.html) continue ;;
+              google*.html|*/google*.html) continue ;;
+              *.html)
+                HTML_INDEXABLE=1
+                echo "Changed HTML: $f"
+                ;;
+            esac
+          done
+          if [ "$HTML_INDEXABLE" -eq 1 ]; then
+            echo "has_html=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_html=false" >> "$GITHUB_OUTPUT"
+            echo "No indexable HTML changes."
+          fi
+
+      - name: Run IndexNow self-tests
+        if: steps.detect.outputs.has_html == 'true'
+        run: |
+          chmod +x .github/scripts/indexnow-submit.sh
+          # Self-tests include bounded live URL gate checks (no IndexNow API).
+          .github/scripts/indexnow-submit.sh --self-test
+
+      - name: Wait for Pages and submit IndexNow
+        if: steps.detect.outputs.has_html == 'true'
+        env:
+          BEFORE_SHA: ${{ steps.range.outputs.before }}
+          AFTER_SHA: ${{ steps.range.outputs.after }}
+          REPO_ROOT: .
+          # Bounded wait: key file, then each changed URL (12 * 20s each stage).
+          PAGES_WAIT_ATTEMPTS: "12"
+          PAGES_WAIT_SECONDS: "20"
+          PAGES_URL_WAIT_ATTEMPTS: "12"
+          PAGES_URL_WAIT_SECONDS: "20"
+          API_RETRY_ATTEMPTS: "4"
+          API_RETRY_SECONDS: "15"
+        run: |
+          chmod +x .github/scripts/indexnow-submit.sh
+          .github/scripts/indexnow-submit.sh

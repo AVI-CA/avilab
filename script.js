@@ -3,6 +3,24 @@
   const closeLabel = document.documentElement.lang === "uk" ? "Закрити" : "Close";
   const appleEase = "cubic-bezier(0.22, 1, 0.36, 1)";
   const appleOut = "cubic-bezier(0.4, 0, 1, 1)";
+  const LANG_KEY = "avilab-lang";
+
+  // Persist manual EN/UK choice from .lang-switch links (destination URL wins).
+  document.querySelectorAll(".lang-switch a[href]").forEach((link) => {
+    link.addEventListener("click", () => {
+      try {
+        const url = new URL(link.href, location.href);
+        const path = url.pathname.replace(/\/+$/, "") || "/";
+        const isUk =
+          path === "/avilab/uk" ||
+          path === "/avilab/uk/index.html" ||
+          path.startsWith("/avilab/uk/");
+        localStorage.setItem(LANG_KEY, isUk ? "uk" : "en");
+      } catch (_) {
+        /* storage or URL parse unavailable — navigation still proceeds */
+      }
+    });
+  });
 
   if ("scrollRestoration" in history) {
     history.scrollRestoration = "manual";

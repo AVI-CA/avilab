@@ -4,6 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
+    (function () {
+      var path = location.pathname.replace(/\/+$/, "") || "/";
+      if (path !== "/avilab" && path !== "/avilab/index.html") return;
+
+      var KEY = "avilab-lang";
+      var pref = null;
+      try {
+        pref = localStorage.getItem(KEY);
+      } catch (e) {}
+
+      var goUk = function () {
+        try {
+          localStorage.setItem(KEY, "uk");
+        } catch (e) {}
+        location.replace("/avilab/uk/");
+      };
+
+      if (pref === "uk") {
+        goUk();
+        return;
+      }
+      if (pref === "en") return;
+
+      var list = navigator.languages;
+      if (!list || !list.length) {
+        list = navigator.language ? [navigator.language] : [];
+      }
+      for (var i = 0; i < list.length; i++) {
+        var tag = String(list[i] || "").toLowerCase();
+        if (tag.indexOf("uk") === 0 || tag.indexOf("ru") === 0) {
+          goUk();
+          return;
+        }
+      }
+    })();
+  </script>
+  <script>
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     document.documentElement.classList.add("is-booting");
     document.documentElement.style.overflow = "hidden";

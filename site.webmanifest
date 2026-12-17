@@ -1,7 +1,7 @@
 {
   "name": "AviLab",
   "short_name": "AviLab",
-  "description": "Independent software studio creating apps, games and tools for Apple platforms.",
+  "description": "Independent apps, games and tools for Apple platforms — created by Andrii Ihnatkin.",
   "start_url": "./index.html",
   "display": "browser",
   "background_color": "#0c0d0f",

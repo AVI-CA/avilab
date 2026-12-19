@@ -86,6 +86,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://avi-ca.github.io/avilab/ohsteps/"/>
   </url>
   <url>
+    <loc>https://avi-ca.github.io/avilab/paywork/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/paywork/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/paywork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avi-ca.github.io/avilab/paywork/"/>
+  </url>
+  <url>
+    <loc>https://avi-ca.github.io/avilab/uk/paywork/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/paywork/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/paywork/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://avi-ca.github.io/avilab/paywork/"/>
+  </url>
+  <url>
     <loc>https://avi-ca.github.io/avilab/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/privacy.html"/>

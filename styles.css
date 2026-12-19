@@ -483,6 +483,10 @@ a:hover {
   grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
 }
 
+.app-featured.is-solo {
+  grid-template-columns: 1fr;
+}
+
 .app-featured.is-review {
   border-color: rgba(196, 165, 116, 0.28);
 }
@@ -1311,6 +1315,10 @@ body.is-sheet-open {
   align-items: start;
 }
 
+.product-hero-grid.is-solo {
+  grid-template-columns: 1fr;
+}
+
 @media (min-width: 901px) {
   .product-hero-grid.is-wide {
     grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
@@ -1371,6 +1379,16 @@ body.is-sheet-open {
 
 .product-block p:last-child {
   margin-bottom: 0;
+}
+
+.product-block ul {
+  margin: 0;
+  padding-left: 1.15em;
+  color: var(--text-muted);
+}
+
+.product-block li + li {
+  margin-top: 8px;
 }
 
 .faq-list {

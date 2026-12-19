@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    document.documentElement.classList.add("is-booting");
+    document.documentElement.style.overflow = "hidden";
+    setTimeout(function () {
+      document.documentElement.classList.remove("is-booting");
+      document.documentElement.style.removeProperty("overflow");
+    }, 2500);
+  </script>
+  <title>PayWork — Personal Income Tracking</title>
+  <meta name="description" content="PayWork is a personal income recordkeeping app for iPhone. Record income and pay statements, review activity, and see insights. It is not a bank or payroll service.">
+  <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/">
+  <link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/paywork/">
+  <link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/paywork/">
+  <link rel="alternate" hreflang="x-default" href="https://avi-ca.github.io/avilab/paywork/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AviLab">
+  <meta property="og:title" content="PayWork — Personal Income Tracking">
+  <meta property="og:description" content="A personal income recordkeeping app for iPhone. PayWork is in development and is not a bank or payroll service.">
+  <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/">
+  <meta property="og:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="PayWork — Personal Income Tracking">
+  <meta name="twitter:description" content="A personal income recordkeeping app for iPhone. PayWork is in development and is not a bank or payroll service.">
+  <meta name="twitter:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
+
+  <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0c0d0f">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="stylesheet" href="../styles.css?v=30">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PayWork",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "iOS",
+    "description": "A personal income recordkeeping app for iPhone. Record income and pay statements, review activity, and see insights. PayWork is not a bank or payroll service.",
+    "url": "https://avi-ca.github.io/avilab/paywork/",
+    "image": "https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://avi-ca.github.io/avilab/#organization",
+      "name": "AviLab",
+      "url": "https://avi-ca.github.io/avilab/"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "AviLab",
+        "item": "https://avi-ca.github.io/avilab/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "PayWork",
+        "item": "https://avi-ca.github.io/avilab/paywork/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">
+        <img src="../assets/brand/avilab-mark.png?v=20" width="32" height="32" alt="">
+        <span class="wordmark-text">Avi<span class="wordmark-lab">Lab</span></span>
+      </a>
+      <div class="header-tools">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+        </nav>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="./index.html" hreflang="en-US" lang="en" aria-current="true">EN</a>
+          <a href="../uk/paywork/" hreflang="uk" lang="uk">УК</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="product-hero">
+      <div class="wrap product-hero-grid is-solo">
+        <div>
+          <div class="icon-row">
+            <div class="app-icon app-icon-lg">
+              <img src="../assets/apps/paywork/icon.png" width="1024" height="1024" alt="PayWork app icon">
+            </div>
+            <div class="app-meta">
+              <span class="chip">Finance · Personal Income Tracking</span>
+              <span class="chip chip-build">In development</span>
+            </div>
+          </div>
+          <p class="eyebrow">By Andrii Ihnatkin · AviLab</p>
+          <h1>PayWork — Personal Income Tracking</h1>
+          <p class="app-lede">A quiet record of the income you receive.</p>
+          <p class="product-seo-lead">PayWork is a personal income recordkeeping app for iPhone. It helps you keep income records, pay statements, and income sources together. It is not a bank, payroll provider, or financial institution.</p>
+          <div class="app-actions">
+            <a class="btn btn-ghost" href="../index.html">Back to AviLab</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap product-body">
+      <section class="product-block" id="records" data-reveal>
+        <h2>Income records</h2>
+        <p>PayWork keeps a local record of income you enter or import. Each record can sit with the income source it came from, so the ledger stays a personal history rather than a payroll system.</p>
+      </section>
+
+      <section class="product-block" id="statements" data-reveal>
+        <h2>Pay statements, Net, Gross, and deductions</h2>
+        <p>A pay statement can include Net, Gross, and deductions. PayWork counts Net as the received amount in its totals. Gross and deductions are supporting details. They are not additional received income, and they are not counted again on top of Net.</p>
+      </section>
+
+      <section class="product-block" id="sources" data-reveal>
+        <h2>Income sources</h2>
+        <p>Income sources name where recorded income comes from. They help you keep separate records organized without turning PayWork into an employer or payroll service.</p>
+      </section>
+
+      <section class="product-block" id="activity" data-reveal>
+        <h2>Activity</h2>
+        <p>Activity shows recorded income so you can review entries over time and open a record when you need the details.</p>
+      </section>
+
+      <section class="product-block" id="insights" data-reveal>
+        <h2>Insights</h2>
+        <p>Insights summarizes received income for a chosen period. It can show a total, a trend, and income by source. These figures are only as reliable as the records stored in the app.</p>
+      </section>
+
+      <section class="product-block" id="storage" data-reveal>
+        <h2>Local storage and backup</h2>
+        <p>PayWork stores ledger records locally on the device. It can write an encrypted backup file. Backup encryption applies to the backup file and does not encrypt the live database. PayWork does not store the backup password for you.</p>
+        <p>This page does not promise absolute security, permanent preservation, or that a lost backup can be recovered. The Data &amp; Backup Notice describes backup, restore, and deletion limits.</p>
+      </section>
+
+      <section class="product-block" id="availability" data-reveal>
+        <h2>Availability</h2>
+        <p>PayWork is in development. This page does not offer a download.</p>
+      </section>
+
+      <section class="product-block" id="legal" data-reveal>
+        <h2>Privacy &amp; Legal</h2>
+        <p>These published pages describe PayWork privacy, terms, financial limits, and data handling.</p>
+        <ul>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Notice</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong><span class="wordmark-text">Avi<span class="wordmark-lab">Lab</span></span></strong>
+          Personal ideas. Made for everyone.
+        </div>
+        <div class="footer-end">
+        <nav class="footer-links" aria-label="Footer">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+          <a href="../privacy.html">Privacy Policy</a>
+          <a href="../terms.html">Terms of Use</a>
+        </nav>
+        <nav class="footer-social" aria-label="AviLab on the web">
+          <a href="https://www.youtube.com/@avi_ca" target="_blank" rel="noopener noreferrer" aria-label="AviLab on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3.05 3.05 0 0 0-2.15-2.16C19.4 3.7 12 3.7 12 3.7s-7.4 0-9.35.34A3.05 3.05 0 0 0 .5 6.2 32.4 32.4 0 0 0 0 12a32.4 32.4 0 0 0 .5 5.8 3.05 3.05 0 0 0 2.15 2.16C4.6 20.3 12 20.3 12 20.3s7.4 0 9.35-.34A3.05 3.05 0 0 0 23.5 17.8 32.4 32.4 0 0 0 24 12a32.4 32.4 0 0 0-.5-5.8zM9.75 15.57V8.43L15.84 12l-6.09 3.57z"/></svg></a>
+          <a href="https://www.reddit.com/r/AviLab/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on Reddit" title="Reddit"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.5 3.2a1.1 1.1 0 0 0-.2 2.18c1.52.16 2.67.7 3.38 1.18a3.62 3.62 0 0 1 4.9 1.18 3.6 3.6 0 0 1-1.55 5.3c.08.44.12.9.12 1.36 0 3.54-3.85 6.4-8.6 6.4s-8.6-2.86-8.6-6.4c0-.46.04-.92.12-1.36A3.6 3.6 0 0 1 2.52 7.74a3.62 3.62 0 0 1 4.9-1.18c.71-.48 1.86-1.02 3.38-1.18a1.1 1.1 0 1 0 .9-2.18h.01zm-5.23 9.05a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zm5.46 0a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zM8.7 16.5a.9.9 0 0 0 .08 1.27 4.7 4.7 0 0 0 6.44 0 .9.9 0 1 0-1.2-1.35 2.9 2.9 0 0 1-4.04 0 .9.9 0 0 0-1.28.08z"/></svg></a>
+          <a href="https://www.linkedin.com/company/aviappslabs/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.2 8.48h4.6V23H.2V8.48zM8.14 8.48h4.4v1.98h.06c.61-1.16 2.11-2.38 4.35-2.38 4.65 0 5.5 3.06 5.5 7.04V23h-4.6v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.8V23H8.14V8.48z"/></svg></a>
+        </nav>
+        </div>
+      <p class="copyright">© 2026 AviLab. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js?v=10" defer></script>
+</body>
+</html>

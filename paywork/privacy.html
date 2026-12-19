@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Privacy Policy — PayWork</title>
+  <meta name="description" content="Privacy Policy for PayWork, a local-first personal income tracking application.">
+  <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AviLab">
+  <meta property="og:title" content="Privacy Policy — PayWork">
+  <meta property="og:description" content="How PayWork handles information for local personal income records.">
+  <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/privacy.html">
+  <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0c0d0f">
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">
+        <img src="../assets/brand/avilab-mark.png?v=20" width="32" height="32" alt="">
+        <span class="wordmark-text">Avi<span class="wordmark-lab">Lab</span></span>
+      </a>
+      <div class="header-tools">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <header class="legal-hero">
+      <div class="wrap">
+        <p class="eyebrow">Legal · PayWork</p>
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">Last updated: 19 December 2026</p>
+      </div>
+    </header>
+    <div class="wrap legal-body">
+      <p>This policy explains how <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”), handles information for <strong>PayWork</strong>. The operator is based in Ontario, Canada. AviLab is a brand name, not a corporation or separate legal entity. Apps may be published under the Apple Developer account named AVI Apps Labs. That account name is not a separate legal operator. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
+      <p>PayWork is a local-first personal income tracking application. It is a recordkeeping tool. It is not a bank, payroll provider, or financial institution.</p>
+      <p>This page describes the PayWork implementation inspected for this revision. It does not guarantee that every future version, device backup, or external platform will behave the same way.</p>
+
+      <h2>1. Information stored on the device</h2>
+      <p>Ledger data is stored in a local SQLite database in the app’s Application Support location. The inspected database file is <code>Application Support/PayWork2/PayWork2.sqlite</code> inside the app container. The live database is not encrypted by the backup encryption mechanism described in the <a href="./data-backup.html">Data &amp; Backup Notice</a>.</p>
+      <p>Stored ledger information includes income records, pay-statement details and lines, income sources, ledger metadata, time off, leave, and benefits.</p>
+      <p>Appearance, currency, employment start date, and reminder settings are stored in UserDefaults on the device.</p>
+
+      <h2>2. Notifications</h2>
+      <p>PayWork uses local notifications for time-off and benefit reminders. Whether a reminder is shown depends on the permission you grant and on iOS. This page does not guarantee that a notification will be delivered at a particular time.</p>
+
+      <h2>3. Accounts, cloud storage, and network services</h2>
+      <p>In the inspected PayWork source, no operator account and no operator-side cloud storage were identified. No Firebase service, analytics SDK, iCloud entitlement, or app network client was found in that source.</p>
+      <p>That statement is limited to the inspected implementation. It is not a promise that a later version, Apple, or another platform will never process device information.</p>
+
+      <h2>4. Backups, file sharing, and copies outside the app</h2>
+      <p>PayWork can write an encrypted backup file to the app’s Documents folder. File sharing is enabled, so you may be able to access or transfer those files through supported iOS file-sharing mechanisms.</p>
+      <p>Operating-system backups, device backups, Files, and user-managed file transfers may be governed by Apple and by your device settings. This page does not claim that PayWork data can never leave the device.</p>
+      <p>The Data &amp; Backup Notice describes backup contents, restore, deletion limits, and import behavior in more detail.</p>
+
+      <h2>5. Import with AI</h2>
+      <p>Import with AI copies instruction text to the clipboard. You choose an external AI application and supply information there. PayWork later reads a user-selected <code>.pwimport</code> file. Nothing is saved to the ledger until you review and confirm.</p>
+      <p>The external AI provider’s processing, retention, and privacy practices are outside PayWork’s control. This page does not promise that the external provider does not retain documents you give it.</p>
+
+      <h2>6. What this policy does not say</h2>
+      <p>This page does not claim that the live database is encrypted, that a lost backup can be recovered, or that deleting the app removes every copy that a device backup or file transfer may have kept.</p>
+
+      <h2>7. Your choices</h2>
+      <p>You can edit or delete records in the app, turn off notification permission in iOS Settings, and remove backup files you no longer want to keep. Delete All Transactions does not delete every PayWork record. See the Data &amp; Backup Notice.</p>
+      <p>Because the inspected implementation keeps the ledger on the device, the operator does not hold a PayWork account database for those records. If you email support, we receive what you send.</p>
+
+      <h2>8. Children</h2>
+      <p>PayWork is a personal recordkeeping tool and is not directed at children under 13.</p>
+
+      <h2>9. Changes and contact</h2>
+      <p>If this policy changes, the revised text will be posted with a new date.</p>
+      <p>Privacy questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
+      <p>Related pages: <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="./data-backup.html">Data &amp; Backup Notice</a> · <a href="../index.html#support">Support</a>.</p>
+      <p class="legal-foot">This page describes product practices. It is not legal advice and is not a substitute for advice from a lawyer in your country.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>AviLab</strong>
+          Independent developer.
+        </div>
+        <div class="footer-end">
+          <nav class="footer-links" aria-label="Footer">
+            <a href="../index.html#apps">Apps</a>
+            <a href="../index.html#support">Support</a>
+            <a href="./privacy.html" aria-current="page">Privacy Policy</a>
+            <a href="./terms.html">Terms of Use</a>
+          </nav>
+        </div>
+        <p class="copyright">© 2026 AviLab. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js?v=10" defer></script>
+</body>
+</html>

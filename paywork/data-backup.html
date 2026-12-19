@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Data &amp; Backup Notice — PayWork</title>
+  <meta name="description" content="Data and backup notice for PayWork local records, encrypted backups, restore, deletion, and import.">
+  <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/data-backup.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AviLab">
+  <meta property="og:title" content="Data &amp; Backup Notice — PayWork">
+  <meta property="og:description" content="How PayWork stores local records and handles backups, restore, deletion, and import.">
+  <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/data-backup.html">
+  <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#0c0d0f">
+  <link rel="stylesheet" href="../styles.css?v=29">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../index.html">
+        <img src="../assets/brand/avilab-mark.png?v=20" width="32" height="32" alt="">
+        <span class="wordmark-text">Avi<span class="wordmark-lab">Lab</span></span>
+      </a>
+      <div class="header-tools">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <header class="legal-hero">
+      <div class="wrap">
+        <p class="eyebrow">Legal · PayWork</p>
+        <h1>Data &amp; Backup Notice</h1>
+        <p class="legal-meta">Last updated: 19 December 2026</p>
+      </div>
+    </header>
+    <div class="wrap legal-body">
+      <p>This notice describes PayWork data handling by <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong>. AviLab is a brand name, not a corporation or separate legal entity. It describes the inspected implementation. It is not a guarantee of recovery, permanent preservation, or absolute security.</p>
+
+      <h2>1. Local database</h2>
+      <p>The active ledger is stored in the app’s local SQLite database, in the app’s Application Support location. The inspected file is <code>Application Support/PayWork2/PayWork2.sqlite</code> inside the app container.</p>
+      <p>The live database is not encrypted by the backup encryption described below. This notice does not claim that the live database is encrypted.</p>
+      <p>The database stores income records, pay-statement details and lines, income sources, ledger metadata, time off, leave, and benefits. Appearance, currency, employment start date, and reminder settings are stored separately in UserDefaults.</p>
+
+      <h2>2. Encrypted backup</h2>
+      <p>A PayWork backup file uses the extension <code>.paywork2backup</code>. The sealed envelope format is <code>paywork2.backup.sealed</code>. The backup payload is encrypted with AES-256-GCM. The key is derived with PBKDF2-HMAC-SHA256 using 200,000 iterations.</p>
+      <p>A current backup includes income, sources, metadata, time off, leave, benefits, appearance, and currency preferences. Where the backup format includes it, the backup also includes the employment start date. Reminder switches are not included in the backup model.</p>
+      <p>PayWork does not store the backup password for you. If the backup file or password is lost or damaged, this notice does not promise that the backup can be recovered. Backup encryption applies to the backup file. It does not encrypt the live database.</p>
+
+      <h2>3. Backup location</h2>
+      <p>Backup files are written to the app’s Documents folder. File sharing is enabled. You may be able to access or transfer those files through supported iOS file-sharing mechanisms, including Files.</p>
+      <p>Operating-system backups, device backups, and user-managed transfers may copy app data or backup files according to Apple’s behavior and your device settings. This notice does not promise that device or Files backups can never be copied outside the device.</p>
+
+      <h2>4. Restore</h2>
+      <p>Restore replaces the current ledger dataset. A current backup also replaces time off, leave, benefits, appearance, and currency settings included in the backup. Where the backup includes an employment start date, restore also writes that setting.</p>
+      <p>Restore cannot be undone through the app. Keep a separate backup before restoring if you may need the current records. This notice does not promise that a restore will succeed or that an earlier state can be recovered afterward.</p>
+
+      <h2>5. Delete All Transactions</h2>
+      <p>Delete All Transactions deletes income records. Related pay-statement details and lines are removed with those records.</p>
+      <p>This operation does not delete income sources, time off, benefits, preferences, or saved backup files. A temporary in-memory undo copy may remain until that undo state is cleared. Delete All Transactions is not a deletion of all PayWork data.</p>
+
+      <h2>6. Import with AI</h2>
+      <p>Import with AI copies instruction text to the clipboard. You choose an external AI application and supply the information there. PayWork later reads a user-selected <code>.pwimport</code> file. Selecting a file does not save ledger records. Nothing is saved to the ledger until you review and confirm.</p>
+      <p>The external AI provider’s processing, retention, and privacy practices are outside PayWork’s control. This notice does not promise that the external provider does not retain documents you give it.</p>
+
+      <h2>7. Other import support in the source</h2>
+      <p>The inspected source also contains support for importing eligible pay-statement records from a <code>.payworkbackup</code> file. That import inserts eligible records without modifying the original file. The reviewed Settings screen did not expose this import flow. This notice does not present that flow as a currently available user-facing feature.</p>
+
+      <h2>8. Contact</h2>
+      <p>Questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
+      <p>Related pages: <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="../index.html#support">Support</a>.</p>
+      <p class="legal-foot">This notice describes product behavior. It is not legal advice.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>AviLab</strong>
+          Independent developer.
+        </div>
+        <div class="footer-end">
+          <nav class="footer-links" aria-label="Footer">
+            <a href="../index.html#apps">Apps</a>
+            <a href="../index.html#support">Support</a>
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Use</a>
+          </nav>
+        </div>
+        <p class="copyright">© 2026 AviLab. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js?v=10" defer></script>
+</body>
+</html>

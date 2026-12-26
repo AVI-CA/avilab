@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Privacy Policy — PayWork</title>
-  <meta name="description" content="Privacy Policy for PayWork, a local-first personal income tracking application.">
+  <meta name="description" content="Privacy Policy for PayWork, an iPhone app for your own records of working time and received money.">
   <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AviLab">
   <meta property="og:title" content="Privacy Policy — PayWork">
-  <meta property="og:description" content="How PayWork handles information for local personal income records.">
+  <meta property="og:description" content="How PayWork handles your records of work and money.">
   <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/privacy.html">
   <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
@@ -39,50 +39,69 @@
       <div class="wrap">
         <p class="eyebrow">Legal · PayWork</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated: 19 December 2026</p>
+        <p class="legal-meta">Last updated: 26 December 2026</p>
         <p class="legal-meta">Effective Date: January 1, 2027</p>
       </div>
     </header>
     <div class="wrap legal-body">
       <p>This policy explains how <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”), handles information for <strong>PayWork</strong>. The operator is based in Ontario, Canada. AviLab is a brand name, not a corporation or separate legal entity. Apps may be published under the Apple Developer account named AVI Apps Labs. That account name is not a separate legal operator. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
-      <p>PayWork is a local-first personal income tracking application. It is a recordkeeping tool. It is not a bank, payroll provider, or financial institution.</p>
-      <p>This page describes the PayWork implementation inspected for this revision. It does not guarantee that every future version, device backup, or external platform will behave the same way.</p>
+      <p>PayWork is an iPhone app for keeping your own records of working time and of the money you receive. It is not a bank, payroll provider, or financial institution.</p>
+      <p><strong>In short:</strong> your records are kept on your iPhone. There is no PayWork account, no advertising, and no analytics. We do not receive your records. This page describes PayWork as of the date above.</p>
 
-      <h2>1. Information stored on the device</h2>
-      <p>Ledger data is stored in a local SQLite database in the app’s Application Support location. The inspected database file is <code>Application Support/PayWork2/PayWork2.sqlite</code> inside the app container. The live database is not encrypted by the backup encryption mechanism described in the <a href="./data-backup.html">Data &amp; Backup Notice</a>.</p>
-      <p>Stored ledger information includes income records, pay-statement details and lines, income sources, ledger metadata, time off, leave, and benefits.</p>
-      <p>Appearance, currency, employment start date, and reminder settings are stored in UserDefaults on the device.</p>
+      <h2>1. What PayWork stores on your iPhone</h2>
+      <ul>
+        <li>Working time: shifts, planned shifts, running timers, breaks, notes, jobs, and tasks.</li>
+        <li>Employers and clients: names, pay rates and rules, paydays, date of hire, and, if you add them, an employee number, a contact name, phone, email, and notes.</li>
+        <li>Money: received payments, pay statements with their lines, and annual summaries.</li>
+        <li>Vacation, sick leave, other leave, holidays, and benefits.</li>
+        <li>Workplaces, if you add them: the point on the map, its size, and an optional name.</li>
+        <li>Settings, such as currency, formats, appearance, reminders, and app lock.</li>
+      </ul>
+      <p>The records are in a database inside the app. PayWork does not add its own encryption to that database. The protection of your iPhone, such as its passcode, applies to it.</p>
 
-      <h2>2. Notifications</h2>
-      <p>PayWork uses local notifications for time-off and benefit reminders. Whether a reminder is shown depends on the permission you grant and on iOS. This page does not guarantee that a notification will be delivered at a particular time.</p>
+      <h2>2. Location and maps</h2>
+      <p>Location is optional. PayWork asks for it only when you set a workplace from your current position or use reminders at a workplace. Workplaces stay on your iPhone and are not part of a backup.</p>
+      <p>iOS itself watches for arriving at or leaving a workplace and shows the reminder. PayWork does not keep a history of where you go, and it never starts or stops a timer because of your location.</p>
+      <p>The map and the address search are provided by Apple. When you use them, Apple receives what it needs to show the map or find the address. Apple’s privacy policy applies to that.</p>
 
-      <h2>3. Accounts, cloud storage, and network services</h2>
-      <p>In the inspected PayWork source, no operator account and no operator-side cloud storage were identified. No Firebase service, analytics SDK, iCloud entitlement, or app network client was found in that source.</p>
-      <p>That statement is limited to the inspected implementation. It is not a promise that a later version, Apple, or another platform will never process device information.</p>
+      <h2>3. Camera, photos, and PDF files</h2>
+      <p>You can fill in a pay statement from a photo or a PDF. The text is read on your iPhone. PayWork does not send the picture or file anywhere and does not keep it.</p>
 
-      <h2>4. Backups, file sharing, and copies outside the app</h2>
-      <p>PayWork can write an encrypted backup file to the app’s Documents folder. File sharing is enabled, so you may be able to access or transfer those files through supported iOS file-sharing mechanisms.</p>
-      <p>Operating-system backups, device backups, Files, and user-managed file transfers may be governed by Apple and by your device settings. This page does not claim that PayWork data can never leave the device.</p>
-      <p>The Data &amp; Backup Notice describes backup contents, restore, deletion limits, and import behavior in more detail.</p>
+      <h2>4. Face ID, Touch ID, and passcode</h2>
+      <p>If you turn on the app lock, iOS checks your face, fingerprint, or passcode. PayWork learns only whether the check succeeded.</p>
 
-      <h2>5. Import with AI</h2>
-      <p>Import with AI copies instruction text to the clipboard. You choose an external AI application and supply information there. PayWork later reads a user-selected <code>.pwimport</code> file. Nothing is saved to the ledger until you review and confirm.</p>
-      <p>The external AI provider’s processing, retention, and privacy practices are outside PayWork’s control. This page does not promise that the external provider does not retain documents you give it.</p>
+      <h2>5. Notifications, widgets, and the Lock Screen</h2>
+      <p>Reminders are created on your iPhone. Whether and when they appear depends on your permission and on iOS.</p>
+      <p>Widgets, the timer on the Lock Screen, and reminders can show an employer’s name, hours, or amounts to anyone who can see your screen. You can hide amounts in PayWork, and you can turn off notifications in iOS Settings.</p>
 
-      <h2>6. What this policy does not say</h2>
-      <p>This page does not claim that the live database is encrypted, that a lost backup can be recovered, or that deleting the app removes every copy that a device backup or file transfer may have kept.</p>
+      <h2>6. Accounts and network services</h2>
+      <p>PayWork has no account and no server of ours. It contains no advertising and no analytics or tracking code. Apart from Apple’s maps described above, the app does not connect to online services. Links on the About PayWork screen open in your browser or mail app.</p>
+      <p>Apple may give developers general statistics and crash reports from people who agreed to share them in iOS Settings. Apple’s privacy policy applies to that.</p>
 
-      <h2>7. Your choices</h2>
-      <p>You can edit or delete records in the app, turn off notification permission in iOS Settings, and remove backup files you no longer want to keep. Delete All Transactions does not delete every PayWork record. See the Data &amp; Backup Notice.</p>
-      <p>Because the inspected implementation keeps the ledger on the device, the operator does not hold a PayWork account database for those records. If you email support, we receive what you send.</p>
+      <h2>7. Copies that leave the app</h2>
+      <ul>
+        <li>Encrypted backups are saved in the PayWork folder on your iPhone or in a folder you choose. If you choose iCloud Drive or another storage service, its provider keeps the file.</li>
+        <li>PDF and CSV exports are not encrypted. They go where you send them.</li>
+        <li>Backups of the whole iPhone, made by Apple’s tools, may include PayWork data.</li>
+      </ul>
+      <p><a href="./data-backup.html">Data &amp; Backup Information</a> explains backups, restoring, and deleting in detail.</p>
 
-      <h2>8. Children</h2>
-      <p>PayWork is a personal recordkeeping tool and is not directed at children under 13.</p>
+      <h2>8. Import with AI</h2>
+      <p>This feature copies instructions that you paste into ChatGPT or another AI service yourself. You decide which documents to give that service. PayWork then reads the file you select, and nothing is saved until you review and confirm it.</p>
+      <p>What the AI service does with your documents is governed by its own terms and privacy policy. We do not control it. Pay documents can contain sensitive details, so consider removing what is not needed.</p>
 
-      <h2>9. Changes and contact</h2>
-      <p>If this policy changes, the revised text will be posted with a new date.</p>
+      <h2>9. Your choices</h2>
+      <p>You can view, correct, export, and delete your records in the app. You can take back permission for location, camera, Face ID, and notifications in iOS Settings at any time.</p>
+      <p>Deleting the app removes its records from the iPhone. It does not remove backups or exports saved elsewhere, or data kept in a backup of the iPhone.</p>
+      <p>If you email support, we receive your address and what you write, and we use it to answer you. Please do not send pay documents or passwords.</p>
+
+      <h2>10. Children</h2>
+      <p>PayWork is not directed at children under 13.</p>
+
+      <h2>11. Changes and contact</h2>
+      <p>If this policy changes, the revised text will be posted here with a new date.</p>
       <p>Privacy questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
-      <p>Related pages: <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="./data-backup.html">Data &amp; Backup Notice</a> · <a href="../index.html#support">Support</a>.</p>
+      <p>Related pages: <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="./data-backup.html">Data &amp; Backup Information</a> · <a href="../index.html#support">Support</a>.</p>
       <p class="legal-foot">This page describes product practices. It is not legal advice and is not a substitute for advice from a lawyer in your country.</p>
     </div>
   </main>

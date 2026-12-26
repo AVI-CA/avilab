@@ -12,8 +12,8 @@
       document.documentElement.style.removeProperty("overflow");
     }, 2500);
   </script>
-  <title>PayWork — облік особистого доходу</title>
-  <meta name="description" content="PayWork — програма для особистого обліку доходу на iPhone. Записи доходу, платіжні відомості, активність та огляд. Це не банк і не сервіс нарахування зарплати.">
+  <title>PayWork — робочі години та оплата</title>
+  <meta name="description" content="PayWork — програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. Це не банк і не сервіс нарахування зарплати.">
   <link rel="canonical" href="https://avi-ca.github.io/avilab/uk/paywork/">
   <link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/paywork/">
   <link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/paywork/">
@@ -21,16 +21,16 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AviLab">
-  <meta property="og:title" content="PayWork — облік особистого доходу">
-  <meta property="og:description" content="Програма для особистого обліку доходу на iPhone. PayWork у розробці. Це не банк і не сервіс нарахування зарплати.">
+  <meta property="og:title" content="PayWork — робочі години та оплата">
+  <meta property="og:description" content="Програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. PayWork у розробці. Це не банк і не сервіс нарахування зарплати.">
   <meta property="og:url" content="https://avi-ca.github.io/avilab/uk/paywork/">
   <meta property="og:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
   <meta property="og:locale" content="uk_UA">
   <meta property="og:locale:alternate" content="en_US">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="PayWork — облік особистого доходу">
-  <meta name="twitter:description" content="Програма для особистого обліку доходу на iPhone. PayWork у розробці. Це не банк і не сервіс нарахування зарплати.">
+  <meta name="twitter:title" content="PayWork — робочі години та оплата">
+  <meta name="twitter:description" content="Програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. PayWork у розробці. Це не банк і не сервіс нарахування зарплати.">
   <meta name="twitter:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
 
   <link rel="icon" href="../../assets/brand/favicon.svg?v=21" type="image/svg+xml">
@@ -47,7 +47,7 @@
     "name": "PayWork",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "iOS",
-    "description": "Програма для особистого обліку доходу на iPhone. Записи доходу, платіжні відомості, активність та огляд. PayWork не є банком і не є сервісом нарахування зарплати.",
+    "description": "Програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. PayWork не є банком і не є сервісом нарахування зарплати.",
     "url": "https://avi-ca.github.io/avilab/uk/paywork/",
     "image": "https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png",
     "inLanguage": "uk",
@@ -113,14 +113,14 @@
               <img src="../../assets/apps/paywork/icon.png" width="1024" height="1024" alt="Іконка PayWork">
             </div>
             <div class="app-meta">
-              <span class="chip">Фінанси · облік особистого доходу</span>
+              <span class="chip">Фінанси · робота і гроші</span>
               <span class="chip chip-build">У розробці</span>
             </div>
           </div>
           <p class="eyebrow">Андрій Ігнаткін · AviLab</p>
-          <h1>PayWork — облік особистого доходу</h1>
-          <p class="app-lede">Спокійний запис доходу, який ви отримуєте.</p>
-          <p class="product-seo-lead">PayWork — програма для особистого обліку доходу на iPhone. Вона допомагає тримати разом записи доходу, платіжні відомості та джерела доходу. Це не банк, не сервіс нарахування зарплати і не фінансова установа.</p>
+          <h1>PayWork — робочі години та оплата</h1>
+          <p class="app-lede">Ваша робота і ваші гроші в одному місці.</p>
+          <p class="product-seo-lead">PayWork — програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. Вона допомагає побачити, скільки ви заробили, що надійшло і чи це збігається. Це не банк, не сервіс нарахування зарплати і не фінансова установа.</p>
           <div class="app-actions">
             <a class="btn btn-ghost" href="../index.html">Назад до AviLab</a>
           </div>
@@ -129,35 +129,45 @@
     </section>
 
     <div class="wrap product-body">
+      <section class="product-block" id="time" data-reveal>
+        <h2>Робочий час</h2>
+        <p>Запускайте й зупиняйте таймер або запишіть зміну пізніше. Перерви, понаднормові та доплати рахуються за вашими правилами. Давніші записи зберігають ставку свого дня.</p>
+      </section>
+
+      <section class="product-block" id="plans" data-reveal>
+        <h2>Заплановані зміни</h2>
+        <p>Запишіть зміни наперед. Після роботи PayWork запитає, чи все було так, і лише тоді порахує години.</p>
+      </section>
+
       <section class="product-block" id="records" data-reveal>
-        <h2>Записи доходу</h2>
-        <p>PayWork зберігає локальний запис доходу, який ви вводите або імпортуєте. Запис можна пов’язати з джерелом доходу, щоб журнал лишався особистою історією, а не системою нарахування зарплати.</p>
+        <h2>Отримані гроші</h2>
+        <p>Розрахований заробіток сам не стає доходом. PayWork записує гроші, коли ви підтвердите, що вони надійшли, із сумою, яку ви ввели.</p>
       </section>
 
       <section class="product-block" id="statements" data-reveal>
-        <h2>Платіжні відомості, Net, Gross і утримання</h2>
-        <p>Платіжна відомість може містити Net, Gross і утримання. У підсумках PayWork рахує Net як отриману суму. Gross і утримання — допоміжні деталі. Вони не є додатковим отриманим доходом і не додаються до Net ще раз.</p>
+        <h2>Розрахункові листки</h2>
+        <p>Зберігайте суму до виплати, нараховане й утримання або заповніть їх із фото чи PDF, які читаються на вашому iPhone. PayWork порівнює листок із вашими годинами. Отримані гроші рахуються один раз.</p>
       </section>
 
-      <section class="product-block" id="sources" data-reveal>
-        <h2>Джерела доходу</h2>
-        <p>Джерела доходу називають, звідки походить записаний дохід. Вони допомагають упорядкувати окремі записи, не перетворюючи PayWork на сервіс роботодавця чи нарахування зарплати.</p>
+      <section class="product-block" id="employers" data-reveal>
+        <h2>Роботодавці та клієнти</h2>
+        <p>У кожного свої ставки, день виплати, роботи та історія. PayWork підходить для одного роботодавця, кількох або власних клієнтів.</p>
       </section>
 
-      <section class="product-block" id="activity" data-reveal>
-        <h2>Активність</h2>
-        <p>Активність показує записаний дохід, щоб можна було переглянути записи з часом і відкрити потрібний запис.</p>
+      <section class="product-block" id="leave" data-reveal>
+        <h2>Відпустка, лікарняні та пільги</h2>
+        <p>Видно, що використано і що залишилося, за правилами, які ви ввели.</p>
       </section>
 
-      <section class="product-block" id="insights" data-reveal>
-        <h2>Огляд</h2>
-        <p>Огляд підсумовує отриманий дохід за вибраний період. Він може показати загальну суму, динаміку та дохід за джерелами. Ці цифри надійні лише настільки, наскільки надійні записи в програмі.</p>
+      <section class="product-block" id="widgets" data-reveal>
+        <h2>Віджети та екран блокування</h2>
+        <p>Починайте й закінчуйте роботу, дивіться тиждень, наступну зміну та день виплати, не відкриваючи програму.</p>
       </section>
 
       <section class="product-block" id="storage" data-reveal>
-        <h2>Локальне зберігання і резервна копія</h2>
-        <p>PayWork зберігає записи журналу локально на пристрої. Програма може записати зашифрований файл резервної копії. Шифрування резервної копії застосовується до файлу копії і не шифрує робочу базу даних. Пароль резервної копії PayWork для вас не зберігає.</p>
-        <p>Ця сторінка не обіцяє абсолютної безпеки, постійного збереження даних чи відновлення втраченої копії. Обмеження резервного копіювання, відновлення та видалення описані в повідомленні про дані й резервне копіювання.</p>
+        <h2>Ваші дані</h2>
+        <p>Записи лишаються на вашому iPhone. Немає облікового запису, реклами чи відстеження. Резервні копії шифруються вашим паролем, а дані можна експортувати в PDF і CSV.</p>
+        <p>Жодна копія не гарантує від втрати даних. Обмеження описані на сторінці про дані й резервне копіювання.</p>
       </section>
 
       <section class="product-block" id="availability" data-reveal>
@@ -172,7 +182,7 @@
           <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
           <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
           <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Notice</a></li>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
         </ul>
       </section>
     </div>

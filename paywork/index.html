@@ -12,8 +12,8 @@
       document.documentElement.style.removeProperty("overflow");
     }, 2500);
   </script>
-  <title>PayWork — Personal Income Tracking</title>
-  <meta name="description" content="PayWork is a personal income recordkeeping app for iPhone. Record income and pay statements, review activity, and see insights. It is not a bank or payroll service.">
+  <title>PayWork — Work Hours and Pay</title>
+  <meta name="description" content="PayWork is an iPhone app for your working hours and the money you receive for them. Record shifts and pay statements and compare them. It is not a bank or payroll service.">
   <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/">
   <link rel="alternate" hreflang="en-US" href="https://avi-ca.github.io/avilab/paywork/">
   <link rel="alternate" hreflang="uk" href="https://avi-ca.github.io/avilab/uk/paywork/">
@@ -21,16 +21,16 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AviLab">
-  <meta property="og:title" content="PayWork — Personal Income Tracking">
-  <meta property="og:description" content="A personal income recordkeeping app for iPhone. PayWork is in development and is not a bank or payroll service.">
+  <meta property="og:title" content="PayWork — Work Hours and Pay">
+  <meta property="og:description" content="An iPhone app for your working hours and the money you receive for them. PayWork is in development and is not a bank or payroll service.">
   <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/">
   <meta property="og:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="uk_UA">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="PayWork — Personal Income Tracking">
-  <meta name="twitter:description" content="A personal income recordkeeping app for iPhone. PayWork is in development and is not a bank or payroll service.">
+  <meta name="twitter:title" content="PayWork — Work Hours and Pay">
+  <meta name="twitter:description" content="An iPhone app for your working hours and the money you receive for them. PayWork is in development and is not a bank or payroll service.">
   <meta name="twitter:image" content="https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png">
 
   <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
@@ -47,7 +47,7 @@
     "name": "PayWork",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "iOS",
-    "description": "A personal income recordkeeping app for iPhone. Record income and pay statements, review activity, and see insights. PayWork is not a bank or payroll service.",
+    "description": "An iPhone app for your working hours and the money you receive for them. Record shifts and pay statements and compare them. PayWork is not a bank or payroll service.",
     "url": "https://avi-ca.github.io/avilab/paywork/",
     "image": "https://avi-ca.github.io/avilab/assets/apps/paywork/icon.png",
     "author": {
@@ -112,14 +112,14 @@
               <img src="../assets/apps/paywork/icon.png" width="1024" height="1024" alt="PayWork app icon">
             </div>
             <div class="app-meta">
-              <span class="chip">Finance · Personal Income Tracking</span>
+              <span class="chip">Finance · Work and Money</span>
               <span class="chip chip-build">In development</span>
             </div>
           </div>
           <p class="eyebrow">By Andrii Ihnatkin · AviLab</p>
-          <h1>PayWork — Personal Income Tracking</h1>
-          <p class="app-lede">A quiet record of the income you receive.</p>
-          <p class="product-seo-lead">PayWork is a personal income recordkeeping app for iPhone. It helps you keep income records, pay statements, and income sources together. It is not a bank, payroll provider, or financial institution.</p>
+          <h1>PayWork — Work Hours and Pay</h1>
+          <p class="app-lede">Your work and your money in one place.</p>
+          <p class="product-seo-lead">PayWork is an iPhone app for your working hours and the money you receive for them. It helps you see what you earned, what arrived, and whether the two agree. It is not a bank, payroll provider, or financial institution.</p>
           <div class="app-actions">
             <a class="btn btn-ghost" href="../index.html">Back to AviLab</a>
           </div>
@@ -128,35 +128,45 @@
     </section>
 
     <div class="wrap product-body">
+      <section class="product-block" id="time" data-reveal>
+        <h2>Working time</h2>
+        <p>Start and stop a timer, or enter a shift later. Breaks, overtime, and extra pay follow the rules you set. Earlier entries keep the rate of their day.</p>
+      </section>
+
+      <section class="product-block" id="plans" data-reveal>
+        <h2>Planned shifts</h2>
+        <p>Write down the shifts ahead. After the work, PayWork asks if it was so, and only then counts the hours.</p>
+      </section>
+
       <section class="product-block" id="records" data-reveal>
-        <h2>Income records</h2>
-        <p>PayWork keeps a local record of income you enter or import. Each record can sit with the income source it came from, so the ledger stays a personal history rather than a payroll system.</p>
+        <h2>Money you received</h2>
+        <p>Calculated earnings never become income by themselves. PayWork records money when you say that it arrived, with the amount you enter.</p>
       </section>
 
       <section class="product-block" id="statements" data-reveal>
-        <h2>Pay statements, Net, Gross, and deductions</h2>
-        <p>A pay statement can include Net, Gross, and deductions. PayWork counts Net as the received amount in its totals. Gross and deductions are supporting details. They are not additional received income, and they are not counted again on top of Net.</p>
+        <h2>Pay statements</h2>
+        <p>Keep take-home, gross, and deductions, or fill them in from a photo or PDF read on your iPhone. PayWork compares the statement with your hours. Received money is counted once.</p>
       </section>
 
-      <section class="product-block" id="sources" data-reveal>
-        <h2>Income sources</h2>
-        <p>Income sources name where recorded income comes from. They help you keep separate records organized without turning PayWork into an employer or payroll service.</p>
+      <section class="product-block" id="employers" data-reveal>
+        <h2>Employers and clients</h2>
+        <p>Each one has its own rates, payday, jobs, and history. PayWork suits one employer, several, or your own clients.</p>
       </section>
 
-      <section class="product-block" id="activity" data-reveal>
-        <h2>Activity</h2>
-        <p>Activity shows recorded income so you can review entries over time and open a record when you need the details.</p>
+      <section class="product-block" id="leave" data-reveal>
+        <h2>Vacation, sick leave, and benefits</h2>
+        <p>See what is used and what is left, by the rules you enter.</p>
       </section>
 
-      <section class="product-block" id="insights" data-reveal>
-        <h2>Insights</h2>
-        <p>Insights summarizes received income for a chosen period. It can show a total, a trend, and income by source. These figures are only as reliable as the records stored in the app.</p>
+      <section class="product-block" id="widgets" data-reveal>
+        <h2>Widgets and Lock Screen</h2>
+        <p>Start and stop work, see the week, the next shift, and the next payday without opening the app.</p>
       </section>
 
       <section class="product-block" id="storage" data-reveal>
-        <h2>Local storage and backup</h2>
-        <p>PayWork stores ledger records locally on the device. It can write an encrypted backup file. Backup encryption applies to the backup file and does not encrypt the live database. PayWork does not store the backup password for you.</p>
-        <p>This page does not promise absolute security, permanent preservation, or that a lost backup can be recovered. The Data &amp; Backup Notice describes backup, restore, and deletion limits.</p>
+        <h2>Your data</h2>
+        <p>Records stay on your iPhone. There is no account, no advertising, and no tracking. Backups are encrypted with your password, and you can export to PDF and CSV.</p>
+        <p>No backup is a guarantee against loss. Data &amp; Backup Information explains the limits.</p>
       </section>
 
       <section class="product-block" id="availability" data-reveal>
@@ -171,7 +181,7 @@
           <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
           <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
           <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Notice</a></li>
+          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
         </ul>
       </section>
     </div>

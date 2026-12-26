@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Data &amp; Backup Notice — PayWork</title>
-  <meta name="description" content="Data and backup notice for PayWork local records, encrypted backups, restore, deletion, and import.">
+  <title>Data &amp; Backup Information — PayWork</title>
+  <meta name="description" content="Where PayWork keeps your data, and how encrypted backups, restore, export, and deletion work.">
   <link rel="canonical" href="https://avi-ca.github.io/avilab/paywork/data-backup.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AviLab">
-  <meta property="og:title" content="Data &amp; Backup Notice — PayWork">
+  <meta property="og:title" content="Data &amp; Backup Information — PayWork">
   <meta property="og:description" content="How PayWork stores local records and handles backups, restore, deletion, and import.">
   <meta property="og:url" content="https://avi-ca.github.io/avilab/paywork/data-backup.html">
   <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
@@ -38,47 +38,60 @@
     <header class="legal-hero">
       <div class="wrap">
         <p class="eyebrow">Legal · PayWork</p>
-        <h1>Data &amp; Backup Notice</h1>
-        <p class="legal-meta">Last updated: 19 December 2026</p>
+        <h1>Data &amp; Backup Information</h1>
+        <p class="legal-meta">Last updated: 26 December 2026</p>
         <p class="legal-meta">Effective Date: January 1, 2027</p>
       </div>
     </header>
     <div class="wrap legal-body">
-      <p>This notice describes PayWork data handling by <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong>. AviLab is a brand name, not a corporation or separate legal entity. It describes the inspected implementation. It is not a guarantee of recovery, permanent preservation, or absolute security.</p>
+      <p>This page explains where PayWork keeps your data, what a backup contains, and what restoring and deleting do. PayWork is offered by <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong>. AviLab is a brand name, not a corporation or separate legal entity. This page describes PayWork as of the date above. It is not a guarantee of recovery, permanent preservation, or absolute security.</p>
 
-      <h2>1. Local database</h2>
-      <p>The active ledger is stored in the app’s local SQLite database, in the app’s Application Support location. The inspected file is <code>Application Support/PayWork2/PayWork2.sqlite</code> inside the app container.</p>
-      <p>The live database is not encrypted by the backup encryption described below. This notice does not claim that the live database is encrypted.</p>
-      <p>The database stores income records, pay-statement details and lines, income sources, ledger metadata, time off, leave, and benefits. Appearance, currency, employment start date, and reminder settings are stored separately in UserDefaults.</p>
+      <h2>1. Where your records are</h2>
+      <p>Your records are in a database inside the app on your iPhone. PayWork does not add its own encryption to that database. The protection of your iPhone, such as its passcode, applies to it. The app lock covers the screen and does not encrypt the data.</p>
+      <p>A small separate file holds the texts that the widgets show.</p>
 
-      <h2>2. Encrypted backup</h2>
-      <p>A PayWork backup file uses the extension <code>.paywork2backup</code>. The sealed envelope format is <code>paywork2.backup.sealed</code>. The backup payload is encrypted with AES-256-GCM. The key is derived with PBKDF2-HMAC-SHA256 using 200,000 iterations.</p>
-      <p>A current backup includes income, sources, metadata, time off, leave, benefits, appearance, and currency preferences. Where the backup format includes it, the backup also includes the employment start date. Reminder switches are not included in the backup model.</p>
-      <p>PayWork does not store the backup password for you. If the backup file or password is lost or damaged, this notice does not promise that the backup can be recovered. Backup encryption applies to the backup file. It does not encrypt the live database.</p>
+      <h2>2. What a backup contains</h2>
+      <ul>
+        <li>Employers and clients, jobs, tasks, pay rates and rules, and paydays.</li>
+        <li>Working time, planned shifts, and usual hours.</li>
+        <li>Received payments, pay statements, and annual summaries.</li>
+        <li>Vacation, leave, holidays, and benefits, with the reminders set for vacation.</li>
+        <li>Appearance, currency, formats, the choice of Home blocks, and the employment start date.</li>
+      </ul>
+      <p>A backup does not contain workplaces on the map, other reminder settings, running timers, app lock settings, or the settings of automatic copies. Set them again on a new iPhone.</p>
 
-      <h2>3. Backup location</h2>
-      <p>Backup files are written to the app’s Documents folder. File sharing is enabled. You may be able to access or transfer those files through supported iOS file-sharing mechanisms, including Files.</p>
-      <p>Operating-system backups, device backups, and user-managed transfers may copy app data or backup files according to Apple’s behavior and your device settings. This notice does not promise that device or Files backups can never be copied outside the device.</p>
+      <h2>3. Encryption and the password</h2>
+      <p>Every backup file is encrypted on your iPhone with a password you choose. The file name ends in <code>.paywork2backup</code>. The encryption is AES-256-GCM, with a key made from your password by PBKDF2-HMAC-SHA256 with 200,000 iterations.</p>
+      <ul>
+        <li>When you make a backup yourself, PayWork does not store the password.</li>
+        <li>When you turn on automatic copies, the password is kept in the Keychain of this iPhone so that new copies can be made. It is not moved to another iPhone. Turning automatic copies off deletes it.</li>
+      </ul>
+      <p><strong>Write the password down.</strong> Without it, a backup cannot be opened, and we cannot recover it.</p>
 
-      <h2>4. Restore</h2>
-      <p>Restore replaces the current ledger dataset. A current backup also replaces time off, leave, benefits, appearance, and currency settings included in the backup. Where the backup includes an employment start date, restore also writes that setting.</p>
-      <p>Restore cannot be undone through the app. Keep a separate backup before restoring if you may need the current records. This notice does not promise that a restore will succeed or that an earlier state can be recovered afterward.</p>
+      <h2>4. Automatic copies</h2>
+      <p>Automatic copies are off until you turn them on. PayWork then makes a copy every day, week, or month, when you open the app. It keeps its last five automatic copies in the chosen folder and does not delete the backups you make yourself.</p>
+      <p>A copy in the PayWork folder on your iPhone is lost if the iPhone is lost or the app is deleted. To be safe, choose a folder in iCloud Drive or keep a copy on another device.</p>
 
-      <h2>5. Delete All Transactions</h2>
-      <p>Delete All Transactions deletes income records. Related pay-statement details and lines are removed with those records.</p>
-      <p>This operation does not delete income sources, time off, benefits, preferences, or saved backup files. A temporary in-memory undo copy may remain until that undo state is cleared. Delete All Transactions is not a deletion of all PayWork data.</p>
+      <h2>5. Restore</h2>
+      <p>Restore replaces the records in PayWork with those in the backup. Running timers stay. A backup made by an older version may lack newer kinds of records. In that case those records are removed from the iPhone, and PayWork warns you first.</p>
+      <p>Before restoring, PayWork saves one copy of your current data on the iPhone. <strong>Undo Restore</strong> brings it back and removes anything you added after the restore. The copy is replaced by the next restore.</p>
+      <p>Restore cannot open a backup made by a newer version of PayWork. Update the app first.</p>
 
-      <h2>6. Import with AI</h2>
-      <p>Import with AI copies instruction text to the clipboard. You choose an external AI application and supply the information there. PayWork later reads a user-selected <code>.pwimport</code> file. Selecting a file does not save ledger records. Nothing is saved to the ledger until you review and confirm.</p>
-      <p>The external AI provider’s processing, retention, and privacy practices are outside PayWork’s control. This notice does not promise that the external provider does not retain documents you give it.</p>
+      <h2>6. Export</h2>
+      <p>You can export working time and money as PDF or CSV. These files are not encrypted and are not backups: PayWork cannot restore from them.</p>
 
-      <h2>7. Other import support in the source</h2>
-      <p>The inspected source also contains support for importing eligible pay-statement records from a <code>.payworkbackup</code> file. That import inserts eligible records without modifying the original file. The reviewed Settings screen did not expose this import flow. This notice does not present that flow as a currently available user-facing feature.</p>
+      <h2>7. Deleting</h2>
+      <p>Deleted records can usually be brought back only for a short time, with the Undo button that appears after deleting.</p>
+      <p><strong>Delete All Transactions</strong> deletes all received payments and all pay statements, including statements that are not paid yet. It does not delete working time, employers and clients, leave, benefits, settings, or backup files.</p>
+      <p>Deleting the app removes its records and the PayWork folder with its backups from the iPhone. Copies saved elsewhere stay there. The password of automatic copies may remain in the Keychain, so turn automatic copies off first if you want it removed.</p>
 
-      <h2>8. Contact</h2>
+      <h2>8. Import with AI</h2>
+      <p>PayWork copies instructions that you paste into ChatGPT or another AI service yourself. You then select the <code>.pwimport</code> file it prepared. Selecting a file saves nothing. Records are saved only after you review and confirm them. The AI service’s handling of your documents is outside PayWork’s control.</p>
+
+      <h2>9. Contact</h2>
       <p>Questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
       <p>Related pages: <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="../index.html#support">Support</a>.</p>
-      <p class="legal-foot">This notice describes product behavior. It is not legal advice.</p>
+      <p class="legal-foot">This page describes product behavior. It is not legal advice.</p>
     </div>
   </main>
   <footer class="site-footer">

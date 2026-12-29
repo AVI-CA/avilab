@@ -36,7 +36,7 @@
   <link rel="icon" href="./assets/brand/favicon.svg?v=21" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
   <meta name="theme-color" content="#0c0d0f">
-  <link rel="stylesheet" href="./styles.css?v=29">
+  <link rel="stylesheet" href="./styles.css?v=30">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -66,7 +66,7 @@
       <div class="wrap">
         <p class="eyebrow">Legal</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated: 26 December 2026</p>
+        <p class="legal-meta">Last updated: 29 December 2026</p>
       </div>
     </header>
 
@@ -212,19 +212,19 @@
       <p>With your permission, SUPKA reads workout and related activity information from HealthKit, including activity summaries, exercise time, estimated effort, heart rate, energy, distance, and relevant workout information. It may write workout information, including workouts, heart rate, active energy, distance, workout routes, running speed, and effort score, and paddle-sports distance where the system supports it. This is so sessions can appear in Health and Activity rings. SUPKA does not read or write every HealthKit category. You can revoke access in iOS Settings → Health. We do not sell Health data.</p>
 
       <h3>Apple Watch</h3>
-      <p>The Watch app may use heart rate, a workout session, motion for paddle cadence, and heading for the compass display. Live metrics go to the paired iPhone over WatchConnectivity. The Watch app does not run independently of the iPhone.</p>
+      <p>The Watch app may use heart rate, a workout session, motion for paddle cadence, and heading for the compass display. Live metrics go to the paired iPhone over WatchConnectivity. The Watch app is a companion to the iPhone app. It can record a workout while the iPhone is not nearby; that workout is kept on the Watch and sent to the paired iPhone when the two can connect.</p>
 
       <h3>Weather and water</h3>
-      <p>Approximate location may be sent to <strong>Apple WeatherKit</strong>, or to <strong>Open-Meteo</strong> if WeatherKit is unavailable. The phone requests water temperature from on-device and public sources, such as USGS or NOAA where those datasets exist. If those sources cannot provide a value, the application may show that the water temperature is unavailable. This is convenience information, not a marine forecast you should trust for safety-critical decisions.</p>
+      <p>Air weather comes from <strong>Apple WeatherKit</strong>. Approximate location is sent to it for the current forecast, and the location (to about a kilometre) and time of a saved workout are sent to show the conditions at that time. For workouts in Canada the same rounded location and time are also sent to <strong>Environment and Climate Change Canada</strong> for the Air Quality Health Index. The phone requests water temperature from on-device and public sources, such as USGS or NOAA where those datasets exist. If those sources cannot provide a value, the application may show that the water temperature is unavailable. This is convenience information, not a marine forecast you should trust for safety-critical decisions.</p>
 
       <h3>Maps</h3>
       <p>On iPhone, maps use Apple MapKit. Some previews use OpenStreetMap tiles. Reverse geocoding may use OpenStreetMap Nominatim. If GPS is unavailable, an IP lookup (ipwho.is) may be used only as a fallback for a coarse location.</p>
 
       <h3>Photos</h3>
-      <p>Camera and photo library access are used to take or attach session photos and to save share cards you ask for. Photos stay on the phone.</p>
+      <p>Camera and photo library access are used to take or attach session photos and to save share cards you ask for. SUPKA does not upload photos to a photo store controlled by the operator. A photo picked from your library stays in that library and the app keeps a link to it. Photo files that the app itself keeps, and your profile picture, are included in a backup to your own iCloud or Google Drive if you make one or leave automatic backup on.</p>
 
       <h3>Accounts and copies</h3>
-      <p>SUPKA operates in guest-only mode. The current implementation does not use Firebase Authentication or Cloud Firestore for a SUPKA user account, and the app does not use Apple or Google sign-in to create or delete a SUPKA account. Google sign-in is used for Google Drive backup. iCloud backup uses the device’s iCloud container, not an in-app Apple account sign-in. A backup copy, when one is made, stays in your iCloud or Google Drive quota until you delete it there. We do not keep a SUPKA route database or Pro summaries in Firestore.</p>
+      <p>SUPKA operates in guest-only mode. The current implementation does not use Firebase Authentication or Cloud Firestore for a SUPKA user account, and the app does not use Apple or Google sign-in to create or delete a SUPKA account. Google sign-in is used for Google Drive backup. iCloud backup uses the device’s iCloud container, not an in-app Apple account sign-in. A backup copy can include workouts and GPS tracks, planned routes, saved places, settings (including your emergency contact), your profile name and picture, and photo files kept by the app. Automatic backup on Wi‑Fi is on by default and can be turned off on the Backup screen. A copy stays in your iCloud or Google Drive quota until you delete it there. The operator has no server that receives or stores these copies.</p>
 
       <h3>Liveguard and SOS</h3>
       <p>These features do <strong>not</strong> call 911 or emergency services, and the application does not itself contact emergency services. They do not stream live location to a server controlled by the operator. If you save a contact (name and number you type yourself — the app does not read your address book) and you use SOS or a Liveguard share, the application opens the Messages composer or the system share sheet with prepared information, including a Maps pin and a short status. The application does not automatically send or deliver an SMS or emergency message. If you turned on a Liveguard option, the application may open that composer or share sheet at session start or finish; it still does not send the message itself.</p>
@@ -286,7 +286,7 @@
         <li><strong>Google Gemini</strong> — Car Wallet AI Scan only. <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>.</li>
         <li><strong>GitHub</strong> — this website. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>.</li>
         <li><strong>Vercel</strong> — Car Wallet’s product site and web app hosting. <a href="https://vercel.com/legal/privacy-policy">Vercel privacy</a>.</li>
-        <li><strong>Open-Meteo, OpenStreetMap Nominatim, public water-data agencies</strong> — SUPKA weather, place names, and water temperature where those sources are used.</li>
+        <li><strong>Environment and Climate Change Canada, OpenStreetMap Nominatim, public water-data agencies</strong> — SUPKA air quality in Canada, place names, and water temperature where those sources are used.</li>
       </ul>
       <p>Gmail (Google) is used to receive support email.</p>
 

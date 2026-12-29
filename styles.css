@@ -734,9 +734,9 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 6px;
+  gap: 5px;
   align-items: center;
-  max-width: 140px;
+  max-width: 180px;
 }
 
 .shot-dot {
@@ -1441,6 +1441,178 @@ body.is-sheet-open {
 #faq,
 #pricing {
   scroll-margin-top: calc(var(--header-h) + 14px);
+}
+
+/* SUPKA product page
+   -------------------------------------------------- */
+
+.supka-body {
+  padding-bottom: 88px;
+}
+
+.supka-text {
+  max-width: 68ch;
+}
+
+.product-block .block-lede {
+  max-width: 64ch;
+}
+
+.tile-grid,
+.watch-grid {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+}
+
+.product-block .tile-grid,
+.product-block .watch-grid {
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.product-block .tile-grid li,
+.product-block .watch-grid li {
+  margin: 0;
+}
+
+.tile-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tile-grid li,
+.plan {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+}
+
+.tile-grid strong,
+.watch-grid strong {
+  display: block;
+  color: var(--text);
+}
+
+.tile-grid span,
+.watch-grid span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 280px);
+  gap: 48px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: calc(var(--header-h) + 14px);
+}
+
+.feature.is-flipped {
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+}
+
+.feature.is-flipped .feature-shot {
+  order: -1;
+}
+
+.feature-copy h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  letter-spacing: -0.035em;
+}
+
+.feature-copy p {
+  margin: 0 0 8px;
+  max-width: 44ch;
+  color: var(--text-muted);
+  font-size: 1.08rem;
+}
+
+.watch-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.device-watch {
+  margin: 0 auto 12px;
+  max-width: 190px;
+  padding: 8px;
+  background: #000;
+  border: 2px solid rgba(241, 241, 235, 0.2);
+  border-radius: 26% / 22%;
+}
+
+.device-watch img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18% / 15%;
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.plan h3 {
+  margin: 0 0 6px;
+}
+
+.plan.is-pro {
+  border-color: rgba(201, 232, 106, 0.4);
+}
+
+.product-block .safe-note {
+  margin-top: 16px;
+  font-size: 13.5px;
+  color: var(--text-faint);
+}
+
+@media (max-width: 900px) {
+  .tile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .watch-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .feature,
+  .feature.is-flipped {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 36px 0;
+  }
+
+  .feature.is-flipped .feature-shot {
+    order: 0;
+  }
+
+  .feature-shot {
+    width: min(260px, 100%);
+    justify-self: center;
+  }
+
+  .tile-grid,
+  .plan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .watch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* Responsive

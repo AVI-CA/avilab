@@ -33,7 +33,7 @@ If you later add a custom domain, put the host in a `CNAME` file (see `CNAME.exa
 
 ## Home page
 
-`index.html` and `uk/index.html` use `home.css`: one "world" section per released app, then the apps in development. Home screenshots live in `assets/home/`, app icons shown on pages are `assets/apps/<app>/icon.webp` (256×256).
+`index.html` and `uk/index.html` use `home.css`: one "world" section per released app, then the apps in development. Each world has a swipeable rail with every screenshot, taken from `assets/apps/<app>/*.webp` (same files as the product pages, 880 px wide; tap to enlarge). App icons shown on pages are `assets/apps/<app>/icon.webp` (256×256).
 
 | App | Status |
 | --- | --- |

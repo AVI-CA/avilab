@@ -750,6 +750,17 @@ a:hover {
   transition: width 280ms var(--ease-apple), background 280ms var(--ease-apple);
 }
 
+/* larger touch area than the visible dot */
+.shot-dot {
+  position: relative;
+}
+
+.shot-dot::after {
+  content: "";
+  position: absolute;
+  inset: -14px -3px;
+}
+
 .shot-dot[aria-selected="true"] {
   background: var(--accent);
   width: 18px;
@@ -1840,5 +1851,17 @@ body.is-sheet-open {
   .has-nav-toggle .nav-links a {
     padding: 12px 0;
     font-size: 17px;
+  }
+}
+
+.footer-links a {
+  padding-block: 6px;
+}
+
+/* Never leave content hidden when scripts are off */
+@media (scripting: none) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
   }
 }

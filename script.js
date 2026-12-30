@@ -27,10 +27,6 @@
   }
 
   const locksOnLoad = !document.body.classList.contains("worlds");
-  if (locksOnLoad) {
-    document.documentElement.classList.add("is-booting");
-    document.documentElement.style.overflow = "hidden";
-  }
 
   const hasHash = Boolean(location.hash && location.hash.length > 1);
 
@@ -40,7 +36,14 @@
     document.body.scrollTop = 0;
   };
 
+  // Once the visitor has started to move, loading must not move the page back.
+  let visitorMoved = false;
+  ["wheel", "touchmove", "keydown", "pointerdown"].forEach((type) => {
+    window.addEventListener(type, () => { visitorMoved = true; }, { passive: true, once: true });
+  });
+
   const scrollToHashOrTop = () => {
+    if (visitorMoved) return;
     if (hasHash) {
       const id = decodeURIComponent(location.hash.slice(1));
       const target = id ? document.getElementById(id) : null;
@@ -103,6 +106,9 @@
       });
       document.addEventListener("keydown", (event) => {
         if (event.key === "Escape") setOpen(false);
+      });
+      document.addEventListener("click", (event) => {
+        if (!event.target.closest(".site-header")) setOpen(false);
       });
       tools.append(toggle);
       document.documentElement.classList.add("has-nav-toggle");
@@ -520,6 +526,110 @@
         openSheet(img, api);
       });
     }
+  });
+
+  // Home page screenshot rails: native scrolling, plus arrows, counter and zoom.
+  document.querySelectorAll("[data-rail]").forEach((root) => {
+    const rail = root.querySelector(".w-rail");
+    const items = [...rail.children];
+    const ui = root.querySelector(".w-rail-ui");
+    const prev = ui.querySelector("[data-prev]");
+    const next = ui.querySelector("[data-next]");
+    const count = ui.querySelector(".w-count");
+    let index = 0;
+
+    const maxLeft = () => rail.scrollWidth - rail.clientWidth;
+    const leftFor = (item) => {
+      const style = getComputedStyle(item);
+      const left = style.scrollSnapAlign.includes("center")
+        ? item.offsetLeft + item.offsetWidth / 2 - rail.clientWidth / 2
+        : item.offsetLeft - items[0].offsetLeft;
+      return Math.max(0, Math.min(left, maxLeft()));
+    };
+
+    const show = () => {
+      count.textContent = `${index + 1} / ${items.length}`;
+      prev.disabled = rail.scrollLeft <= 2;
+      next.disabled = rail.scrollLeft >= maxLeft() - 2;
+    };
+
+    const nearest = () => {
+      if (rail.scrollLeft >= maxLeft() - 2) return items.length - 1;
+      let best = 0;
+      let distance = Infinity;
+      items.forEach((item, i) => {
+        const d = Math.abs(leftFor(item) - rail.scrollLeft);
+        if (d < distance) {
+          best = i;
+          distance = d;
+        }
+      });
+      return best;
+    };
+
+    const go = (i, behavior) => {
+      index = (i + items.length) % items.length;
+      rail.scrollTo({ left: leftFor(items[index]), behavior: behavior || (reduce ? "auto" : "smooth") });
+      show();
+    };
+
+    // Arrows move by real scroll positions, so no click is wasted at the end.
+    // While a scroll is still running, count from where it is heading.
+    let heading = null;
+    let settle = 0;
+    ["pointerdown", "wheel", "touchstart"].forEach((type) => {
+      rail.addEventListener(type, () => { heading = null; }, { passive: true });
+    });
+    rail.addEventListener("scroll", () => {
+      clearTimeout(settle);
+      settle = window.setTimeout(() => { heading = null; }, 150);
+    }, { passive: true });
+
+    const step = (delta) => {
+      const from = heading ?? rail.scrollLeft;
+      const lefts = items.map(leftFor);
+      const i = delta > 0
+        ? lefts.findIndex((left) => left > from + 2)
+        : lefts.map((left) => left < from - 2).lastIndexOf(true);
+      if (i < 0) return;
+      heading = lefts[i];
+      rail.scrollTo({ left: heading, behavior: reduce ? "auto" : "smooth" });
+    };
+
+    let queued = false;
+    rail.addEventListener("scroll", () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        if (!sheet) index = nearest();
+        show();
+      });
+    }, { passive: true });
+
+    prev.addEventListener("click", () => step(-1));
+    next.addEventListener("click", () => step(1));
+    window.addEventListener("resize", show, { passive: true });
+
+    const imgAt = (i) => items[(i + items.length) % items.length].querySelector("img");
+    const api = {
+      count: items.length,
+      getIndex: () => index,
+      go: (i) => {
+        go(i, "auto");
+        return imgAt(index);
+      },
+      imgAt,
+    };
+    items.forEach((item, i) => {
+      item.querySelector("button").addEventListener("click", () => {
+        index = i;
+        openSheet(imgAt(i), api);
+      });
+    });
+
+    ui.hidden = false;
+    show();
   });
 
   const finishBoot = () => {

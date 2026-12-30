@@ -15,9 +15,10 @@
   <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <meta name="theme-color" content="#0c0d0f">
-  <link rel="stylesheet" href="../styles.css?v=32">
+  <link rel="stylesheet" href="../styles.css?v=33">
+  <link rel="stylesheet" href="../worlds.css?v=5">
 </head>
-<body>
+<body class="worlds">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -34,21 +35,38 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main id="main" class="page page-legal">
     <header class="legal-hero">
       <div class="wrap">
-        <p class="eyebrow">Legal · PayWork</p>
+        <p class="w-kicker">Legal · PayWork</p>
         <h1>Privacy Policy</h1>
         <p class="legal-meta">Last updated: 26 December 2026</p>
         <p class="legal-meta">Effective Date: January 1, 2027</p>
       </div>
     </header>
-    <div class="wrap legal-body">
+    <div class="wrap legal-layout">
+      <nav class="legal-toc" aria-label="On this page">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#s1">What PayWork stores on your iPhone</a></li>
+          <li><a href="#s2">Location and maps</a></li>
+          <li><a href="#s3">Camera, photos, and PDF files</a></li>
+          <li><a href="#s4">Face ID, Touch ID, and passcode</a></li>
+          <li><a href="#s5">Notifications, widgets, and the Lock Screen</a></li>
+          <li><a href="#s6">Accounts and network services</a></li>
+          <li><a href="#s7">Copies that leave the app</a></li>
+          <li><a href="#s8">Import with AI</a></li>
+          <li><a href="#s9">Your choices</a></li>
+          <li><a href="#s10">Children</a></li>
+          <li><a href="#s11">Changes and contact</a></li>
+        </ol>
+      </nav>
+      <div class="legal-body">
       <p>This policy explains how <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”), handles information for <strong>PayWork</strong>. The operator is based in Ontario, Canada. AviLab is a brand name, not a corporation or separate legal entity. Apps may be published on the App Store under the name Andrii Ihnatkin. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
       <p>PayWork is an iPhone app for keeping your own records of working time and of the money you receive. It is not a bank, payroll provider, or financial institution.</p>
       <p><strong>In short:</strong> your records are kept on your iPhone. There is no PayWork account, no advertising, and no analytics. We do not receive your records. This page describes PayWork as of the date above.</p>
 
-      <h2>1. What PayWork stores on your iPhone</h2>
+      <h2 id="s1">1. What PayWork stores on your iPhone</h2>
       <ul>
         <li>Working time: shifts, planned shifts, running timers, breaks, notes, jobs, and tasks.</li>
         <li>Employers and clients: names, pay rates and rules, paydays, date of hire, and, if you add them, an employee number, a contact name, phone, email, and notes.</li>
@@ -59,26 +77,26 @@
       </ul>
       <p>The records are in a database inside the app. PayWork does not add its own encryption to that database. The protection of your iPhone, such as its passcode, applies to it.</p>
 
-      <h2>2. Location and maps</h2>
+      <h2 id="s2">2. Location and maps</h2>
       <p>Location is optional. PayWork asks for it only when you set a workplace from your current position or use reminders at a workplace. Workplaces stay on your iPhone and are not part of a backup.</p>
       <p>iOS itself watches for arriving at or leaving a workplace and shows the reminder. PayWork does not keep a history of where you go, and it never starts or stops a timer because of your location.</p>
       <p>The map and the address search are provided by Apple. When you use them, Apple receives what it needs to show the map or find the address. Apple’s privacy policy applies to that.</p>
 
-      <h2>3. Camera, photos, and PDF files</h2>
+      <h2 id="s3">3. Camera, photos, and PDF files</h2>
       <p>You can fill in a pay statement from a photo or a PDF. The text is read on your iPhone. PayWork does not send the picture or file anywhere and does not keep it.</p>
 
-      <h2>4. Face ID, Touch ID, and passcode</h2>
+      <h2 id="s4">4. Face ID, Touch ID, and passcode</h2>
       <p>If you turn on the app lock, iOS checks your face, fingerprint, or passcode. PayWork learns only whether the check succeeded.</p>
 
-      <h2>5. Notifications, widgets, and the Lock Screen</h2>
+      <h2 id="s5">5. Notifications, widgets, and the Lock Screen</h2>
       <p>Reminders are created on your iPhone. Whether and when they appear depends on your permission and on iOS.</p>
       <p>Widgets, the timer on the Lock Screen, and reminders can show an employer’s name, hours, or amounts to anyone who can see your screen. You can hide amounts in PayWork, and you can turn off notifications in iOS Settings.</p>
 
-      <h2>6. Accounts and network services</h2>
+      <h2 id="s6">6. Accounts and network services</h2>
       <p>PayWork has no account and no server of ours. It contains no advertising and no analytics or tracking code. Apart from Apple’s maps described above, the app does not connect to online services. Links on the About PayWork screen open in your browser or mail app.</p>
       <p>Apple may give developers general statistics and crash reports from people who agreed to share them in iOS Settings. Apple’s privacy policy applies to that.</p>
 
-      <h2>7. Copies that leave the app</h2>
+      <h2 id="s7">7. Copies that leave the app</h2>
       <ul>
         <li>Encrypted backups are saved in the PayWork folder on your iPhone or in a folder you choose. If you choose iCloud Drive or another storage service, its provider keeps the file.</li>
         <li>PDF and CSV exports are not encrypted. They go where you send them.</li>
@@ -86,23 +104,24 @@
       </ul>
       <p><a href="./data-backup.html">Data &amp; Backup Information</a> explains backups, restoring, and deleting in detail.</p>
 
-      <h2>8. Import with AI</h2>
+      <h2 id="s8">8. Import with AI</h2>
       <p>This feature copies instructions that you paste into ChatGPT or another AI service yourself. You decide which documents to give that service. PayWork then reads the file you select, and nothing is saved until you review and confirm it.</p>
       <p>What the AI service does with your documents is governed by its own terms and privacy policy. We do not control it. Pay documents can contain sensitive details, so consider removing what is not needed.</p>
 
-      <h2>9. Your choices</h2>
+      <h2 id="s9">9. Your choices</h2>
       <p>You can view, correct, export, and delete your records in the app. You can take back permission for location, camera, Face ID, and notifications in iOS Settings at any time.</p>
       <p>Deleting the app removes its records from the iPhone. It does not remove backups or exports saved elsewhere, or data kept in a backup of the iPhone.</p>
       <p>If you email support, we receive your address and what you write, and we use it to answer you. Please do not send pay documents or passwords.</p>
 
-      <h2>10. Children</h2>
+      <h2 id="s10">10. Children</h2>
       <p>PayWork is not directed at children under 13.</p>
 
-      <h2>11. Changes and contact</h2>
+      <h2 id="s11">11. Changes and contact</h2>
       <p>If this policy changes, the revised text will be posted here with a new date.</p>
       <p>Privacy questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
       <p>Related pages: <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="./data-backup.html">Data &amp; Backup Information</a> · <a href="../index.html#support">Support</a>.</p>
       <p class="legal-foot">This page describes product practices. It is not legal advice and is not a substitute for advice from a lawyer in your country.</p>
+      </div>
     </div>
   </main>
   <footer class="site-footer">
@@ -113,17 +132,23 @@
           Independent developer.
         </div>
         <div class="footer-end">
-          <nav class="footer-links" aria-label="Footer">
-            <a href="../index.html#apps">Apps</a>
-            <a href="../index.html#support">Support</a>
-            <a href="./privacy.html" aria-current="page">Privacy Policy</a>
-            <a href="./terms.html">Terms of Use</a>
-          </nav>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+          <a href="../privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="../terms.html">Terms of Use</a>
+        </nav>
+        <nav class="footer-social" aria-label="AviLab on the web">
+          <a href="https://www.youtube.com/@avi_ca" target="_blank" rel="noopener noreferrer" aria-label="AviLab on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3.05 3.05 0 0 0-2.15-2.16C19.4 3.7 12 3.7 12 3.7s-7.4 0-9.35.34A3.05 3.05 0 0 0 .5 6.2 32.4 32.4 0 0 0 0 12a32.4 32.4 0 0 0 .5 5.8 3.05 3.05 0 0 0 2.15 2.16C4.6 20.3 12 20.3 12 20.3s7.4 0 9.35-.34A3.05 3.05 0 0 0 23.5 17.8 32.4 32.4 0 0 0 24 12a32.4 32.4 0 0 0-.5-5.8zM9.75 15.57V8.43L15.84 12l-6.09 3.57z"/></svg></a>
+          <a href="https://www.reddit.com/r/AviLab/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on Reddit" title="Reddit"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.5 3.2a1.1 1.1 0 0 0-.2 2.18c1.52.16 2.67.7 3.38 1.18a3.62 3.62 0 0 1 4.9 1.18 3.6 3.6 0 0 1-1.55 5.3c.08.44.12.9.12 1.36 0 3.54-3.85 6.4-8.6 6.4s-8.6-2.86-8.6-6.4c0-.46.04-.92.12-1.36A3.6 3.6 0 0 1 2.52 7.74a3.62 3.62 0 0 1 4.9-1.18c.71-.48 1.86-1.02 3.38-1.18a1.1 1.1 0 1 0 .9-2.18h.01zm-5.23 9.05a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zm5.46 0a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zM8.7 16.5a.9.9 0 0 0 .08 1.27 4.7 4.7 0 0 0 6.44 0 .9.9 0 1 0-1.2-1.35 2.9 2.9 0 0 1-4.04 0 .9.9 0 0 0-1.28.08z"/></svg></a>
+          <a href="https://www.linkedin.com/company/aviappslabs/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.2 8.48h4.6V23H.2V8.48zM8.14 8.48h4.4v1.98h.06c.61-1.16 2.11-2.38 4.35-2.38 4.65 0 5.5 3.06 5.5 7.04V23h-4.6v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.8V23H8.14V8.48z"/></svg></a>
+        </nav>
         </div>
-        <p class="copyright">© 2026 AviLab. All rights reserved.</p>
       </div>
+      <p class="copyright">© 2026 AviLab. All rights reserved.</p>
     </div>
   </footer>
-  <script src="../script.js?v=13" defer></script>
+  <script src="../script.js?v=14" defer></script>
 </body>
 </html>

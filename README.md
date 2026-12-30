@@ -31,9 +31,9 @@ If you later add a custom domain, put the host in a `CNAME` file (see `CNAME.exa
 
 `.nojekyll` is included so GitHub Pages does not run Jekyll.
 
-## Home page
+## Page design
 
-`index.html` and `uk/index.html` use `home.css`: one "world" section per released app, then the apps in development. Each world has a swipeable rail with every screenshot, taken from `assets/apps/<app>/*.webp` (same files as the product pages, 880 px wide; tap to enlarge). App icons shown on pages are `assets/apps/<app>/icon.webp` (256×256).
+All pages share `worlds.css` on top of `styles.css`. The home page has one "world" section per released app, then the apps in development. Each world has a swipeable rail with every screenshot, taken from `assets/apps/<app>/*.webp` (same files as the product pages, 880 px wide; tap to enlarge). App icons shown on pages are `assets/apps/<app>/icon.webp` (256×256).
 
 | App | Status |
 | --- | --- |

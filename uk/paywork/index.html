@@ -38,7 +38,8 @@
   <meta name="theme-color" content="#0c0d0f">
   <meta name="color-scheme" content="dark">
 
-  <link rel="stylesheet" href="../../styles.css?v=32">
+  <link rel="stylesheet" href="../../styles.css?v=33">
+  <link rel="stylesheet" href="../../worlds.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -81,7 +82,7 @@
   }
   </script>
 </head>
-<body>
+<body class="worlds">
   <a class="skip-link" href="#main">Перейти до змісту</a>
 
   <header class="site-header">
@@ -104,88 +105,94 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="product-hero">
-      <div class="wrap product-hero-grid is-solo">
-        <div>
-          <div class="icon-row">
-            <div class="app-icon app-icon-lg">
-              <img src="../../assets/apps/paywork/icon.webp" width="1024" height="1024" alt="Іконка PayWork">
-            </div>
-            <div class="app-meta">
-              <span class="chip">Фінанси · робота і гроші</span>
-              <span class="chip chip-build">У розробці</span>
-            </div>
+  <main id="main" class="page world-pay">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="page-back" href="../index.html#paywork"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M10.2 2.3 4.5 8l5.7 5.7 1.1-1.1L6.7 8l4.6-4.6z"/></svg>Усі програми</a>
+        <div class="world-grid">
+          <div class="world-copy">
+            <p class="world-mark"><img src="../../assets/apps/paywork/icon.webp" width="64" height="64" alt=""><span>Фінанси · робота і гроші</span><span class="page-status">У розробці</span></p>
+            <h1><span class="page-name">PayWork — робочі години та оплата</span> Години.<br>Гроші.<br>Усе ясно.</h1>
+            <p class="world-text">Ваша робота і ваші гроші в одному місці.</p>
+            <p class="world-note">PayWork — програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. Вона допомагає побачити, скільки ви заробили, що надійшло і чи це збігається. Це не банк, не сервіс нарахування зарплати і не фінансова установа.</p>
+            <p class="page-by">Андрій Ігнаткін · AviLab</p>
           </div>
-          <p class="eyebrow">Андрій Ігнаткін · AviLab</p>
-          <h1>PayWork — робочі години та оплата</h1>
-          <p class="app-lede">Ваша робота і ваші гроші в одному місці.</p>
-          <p class="product-seo-lead">PayWork — програма для iPhone, у якій зберігаються ваші робочі години та гроші, отримані за них. Вона допомагає побачити, скільки ви заробили, що надійшло і чи це збігається. Це не банк, не сервіс нарахування зарплати і не фінансова установа.</p>
-          <div class="app-actions">
-            <a class="btn btn-ghost" href="../index.html">Назад до AviLab</a>
+          <div class="world-stage">
+            <img class="page-icon-art" src="../../assets/apps/paywork/icon.webp" width="256" height="256" alt="">
           </div>
         </div>
       </div>
     </section>
 
-    <div class="wrap product-body">
-      <section class="product-block" id="time" data-reveal>
-        <h2>Робочий час</h2>
-        <p>Запускайте й зупиняйте таймер або запишіть зміну пізніше. Перерви, понаднормові та доплати рахуються за вашими правилами. Давніші записи зберігають ставку свого дня.</p>
-      </section>
+    <section class="page-section">
+      <div class="wrap">
+        <div class="page-cards">
+          <article class="page-card is-wide" id="time" data-reveal>
+            <h2>Робочий час</h2>
+            <p>Запускайте й зупиняйте таймер або запишіть зміну пізніше. Перерви, понаднормові та доплати рахуються за вашими правилами. Давніші записи зберігають ставку свого дня.</p>
+          </article>
+          <article class="page-card is-wide" id="plans" data-reveal>
+            <h2>Заплановані зміни</h2>
+            <p>Запишіть зміни наперед. Після роботи PayWork запитає, чи все було так, і лише тоді порахує години.</p>
+          </article>
+          <article class="page-card" id="records" data-reveal>
+            <h2>Отримані гроші</h2>
+            <p>Розрахований заробіток сам не стає доходом. PayWork записує гроші, коли ви підтвердите, що вони надійшли, із сумою, яку ви ввели.</p>
+          </article>
+          <article class="page-card" id="statements" data-reveal>
+            <h2>Розрахункові листки</h2>
+            <p>Зберігайте суму до виплати, нараховане й утримання або заповніть їх із фото чи PDF, які читаються на вашому iPhone. PayWork порівнює листок із вашими годинами. Отримані гроші рахуються один раз.</p>
+          </article>
+          <article class="page-card" id="employers" data-reveal>
+            <h2>Роботодавці та клієнти</h2>
+            <p>У кожного свої ставки, день виплати, роботи та історія. PayWork підходить для одного роботодавця, кількох або власних клієнтів.</p>
+          </article>
+          <article class="page-card is-wide" id="leave" data-reveal>
+            <h2>Відпустка, лікарняні та пільги</h2>
+            <p>Видно, що використано і що залишилося, за правилами, які ви ввели.</p>
+          </article>
+          <article class="page-card is-wide" id="widgets" data-reveal>
+            <h2>Віджети та екран блокування</h2>
+            <p>Починайте й закінчуйте роботу, дивіться тиждень, наступну зміну та день виплати, не відкриваючи програму.</p>
+          </article>
+          <article class="page-card is-wide" id="storage" data-reveal>
+            <h2>Ваші дані</h2>
+            <p>Записи лишаються на вашому iPhone. Немає облікового запису, реклами чи відстеження. Резервні копії шифруються вашим паролем, а дані можна експортувати в PDF і CSV.</p>
+            <p>Жодна копія не гарантує від втрати даних. Обмеження описані на сторінці про дані й резервне копіювання.</p>
+          </article>
+          <article class="page-card is-wide" id="legal" data-reveal>
+            <h2>Конфіденційність і правова інформація</h2>
+            <p>Опубліковані сторінки PayWork описують конфіденційність, умови, фінансові обмеження та поводження з даними. Правові документи опубліковані англійською.</p>
+            <ul>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section class="product-block" id="plans" data-reveal>
-        <h2>Заплановані зміни</h2>
-        <p>Запишіть зміни наперед. Після роботи PayWork запитає, чи все було так, і лише тоді порахує години.</p>
-      </section>
-
-      <section class="product-block" id="records" data-reveal>
-        <h2>Отримані гроші</h2>
-        <p>Розрахований заробіток сам не стає доходом. PayWork записує гроші, коли ви підтвердите, що вони надійшли, із сумою, яку ви ввели.</p>
-      </section>
-
-      <section class="product-block" id="statements" data-reveal>
-        <h2>Розрахункові листки</h2>
-        <p>Зберігайте суму до виплати, нараховане й утримання або заповніть їх із фото чи PDF, які читаються на вашому iPhone. PayWork порівнює листок із вашими годинами. Отримані гроші рахуються один раз.</p>
-      </section>
-
-      <section class="product-block" id="employers" data-reveal>
-        <h2>Роботодавці та клієнти</h2>
-        <p>У кожного свої ставки, день виплати, роботи та історія. PayWork підходить для одного роботодавця, кількох або власних клієнтів.</p>
-      </section>
-
-      <section class="product-block" id="leave" data-reveal>
-        <h2>Відпустка, лікарняні та пільги</h2>
-        <p>Видно, що використано і що залишилося, за правилами, які ви ввели.</p>
-      </section>
-
-      <section class="product-block" id="widgets" data-reveal>
-        <h2>Віджети та екран блокування</h2>
-        <p>Починайте й закінчуйте роботу, дивіться тиждень, наступну зміну та день виплати, не відкриваючи програму.</p>
-      </section>
-
-      <section class="product-block" id="storage" data-reveal>
-        <h2>Ваші дані</h2>
-        <p>Записи лишаються на вашому iPhone. Немає облікового запису, реклами чи відстеження. Резервні копії шифруються вашим паролем, а дані можна експортувати в PDF і CSV.</p>
-        <p>Жодна копія не гарантує від втрати даних. Обмеження описані на сторінці про дані й резервне копіювання.</p>
-      </section>
-
-      <section class="product-block" id="availability" data-reveal>
+    <section class="page-cta" id="availability">
+      <div class="wrap">
         <h2>Доступність</h2>
         <p>PayWork у розробці. Ця сторінка не пропонує завантаження.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="product-block" id="legal" data-reveal>
-        <h2>Конфіденційність і правова інформація</h2>
-        <p>Опубліковані сторінки PayWork описують конфіденційність, умови, фінансові обмеження та поводження з даними. Правові документи опубліковані англійською.</p>
-        <ul>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
+    <section class="page-more" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title">Інші програми AviLab</h2>
+        <ul class="w-shelf">
+          <li><a href="../car-wallet/"><img src="../../assets/apps/car-wallet/icon.webp" width="108" height="108" alt="" loading="lazy">Car Wallet</a></li>
+          <li><a href="../supka/"><img src="../../assets/apps/supka/icon.webp" width="108" height="108" alt="" loading="lazy">SUPKA</a></li>
+          <li><a href="../sea-battle/"><img src="../../assets/apps/sea-battle/icon.webp" width="108" height="108" alt="" loading="lazy">Sea Battle</a></li>
+          <li><a href="../tank-84/"><img src="../../assets/apps/tank-84/icon.webp" width="108" height="108" alt="" loading="lazy">TANK '84</a></li>
+          <li><a href="../ohsteps/"><img src="../../assets/apps/ohsteps/icon.webp" width="108" height="108" alt="" loading="lazy">OhSteps</a></li>
         </ul>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -214,6 +221,6 @@
     </div>
   </footer>
 
-  <script src="../../script.js?v=13" defer></script>
+  <script src="../../script.js?v=14" defer></script>
 </body>
 </html>

@@ -30,8 +30,9 @@
   <meta name="theme-color" content="#0c0d0f">
   <meta name="color-scheme" content="dark">
 
-  <link rel="stylesheet" href="../../styles.css?v=32">
-  <link rel="stylesheet" href="../../assets/apps/tank-84/guide/guide.css?v=4">
+  <link rel="stylesheet" href="../../styles.css?v=33">
+  <link rel="stylesheet" href="../../worlds.css?v=5">
+  <link rel="stylesheet" href="../../assets/apps/tank-84/guide/guide.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -60,9 +61,8 @@
   }
   </script>
 </head>
-<body class="guide-page">
+<body class="guide-page worlds">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="guide-backdrop" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -84,18 +84,20 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="guide-wrap">
-      <header class="guide-hero">
-        <h1 class="guide-hero-mark">TANK ’84</h1>
-        <p class="guide-hero-line">Hangar field guide — rules, tanks, and power-ups.</p>
-        <div class="guide-cta-row">
-          <a class="guide-store" href="https://apps.apple.com/app/tank-84/id6806829139?pt=129056804&amp;ct=website&amp;mt=8">
-            <img src="../../assets/badges/app-store.svg" width="156" height="52" alt="Get TANK '84 on the App Store">
-          </a>
-          <a class="guide-btn" href="../">Product page</a>
+  <main id="main" class="page world-tank">
+    <section class="page-hero guide-hero">
+      <div class="wrap">
+        <a class="page-back" href="../"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M10.2 2.3 4.5 8l5.7 5.7 1.1-1.1L6.7 8l4.6-4.6z"/></svg>Product page</a>
+        <p class="world-mark"><img src="../../assets/apps/tank-84/icon.webp" width="64" height="64" alt=""><span>Game Guide</span></p>
+        <h1>TANK ’84</h1>
+        <p class="world-text">Hangar field guide — rules, tanks, and power-ups.</p>
+        <div class="world-actions">
+          <a class="store-badge" href="https://apps.apple.com/app/tank-84/id6806829139?pt=129056804&amp;ct=website&amp;mt=8"><img src="../../assets/badges/app-store.svg" width="156" height="52" alt="Get TANK '84 on the App Store"></a>
         </div>
-      </header>
+      </div>
+    </section>
+    <div class="wrap guide-wrap">
+      
 
       <div class="guide-prose">
         <p>TANK ’84 is an original landscape arcade for iPhone and iPad. You command a tank, hold the hangar, and keep the shield at the bottom of the field intact.</p>
@@ -319,7 +321,7 @@
       <p class="copyright">© 2026 AviLab. All rights reserved.</p>
     </div>
   </footer>
-  <script src="../../script.js?v=13" defer></script>
+  <script src="../../script.js?v=14" defer></script>
   <script>
     (function () {
       function isSpriteTarget(el) {

@@ -15,9 +15,10 @@
   <link rel="icon" href="../assets/brand/favicon.svg?v=21" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
   <meta name="theme-color" content="#0c0d0f">
-  <link rel="stylesheet" href="../styles.css?v=32">
+  <link rel="stylesheet" href="../styles.css?v=33">
+  <link rel="stylesheet" href="../worlds.css?v=5">
 </head>
-<body>
+<body class="worlds">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
@@ -34,23 +35,38 @@
       </div>
     </div>
   </header>
-  <main id="main">
+  <main id="main" class="page page-legal">
     <header class="legal-hero">
       <div class="wrap">
-        <p class="eyebrow">Legal · PayWork</p>
+        <p class="w-kicker">Legal · PayWork</p>
         <h1>Data &amp; Backup Information</h1>
         <p class="legal-meta">Last updated: 26 December 2026</p>
         <p class="legal-meta">Effective Date: January 1, 2027</p>
       </div>
     </header>
-    <div class="wrap legal-body">
+    <div class="wrap legal-layout">
+      <nav class="legal-toc" aria-label="On this page">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#s1">Where your records are</a></li>
+          <li><a href="#s2">What a backup contains</a></li>
+          <li><a href="#s3">Encryption and the password</a></li>
+          <li><a href="#s4">Automatic copies</a></li>
+          <li><a href="#s5">Restore</a></li>
+          <li><a href="#s6">Export</a></li>
+          <li><a href="#s7">Deleting</a></li>
+          <li><a href="#s8">Import with AI</a></li>
+          <li><a href="#s9">Contact</a></li>
+        </ol>
+      </nav>
+      <div class="legal-body">
       <p>This page explains where PayWork keeps your data, what a backup contains, and what restoring and deleting do. PayWork is offered by <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong>. AviLab is a brand name, not a corporation or separate legal entity. This page describes PayWork as of the date above. It is not a guarantee of recovery, permanent preservation, or absolute security.</p>
 
-      <h2>1. Where your records are</h2>
+      <h2 id="s1">1. Where your records are</h2>
       <p>Your records are in a database inside the app on your iPhone. PayWork does not add its own encryption to that database. The protection of your iPhone, such as its passcode, applies to it. The app lock covers the screen and does not encrypt the data.</p>
       <p>A small separate file holds the texts that the widgets show.</p>
 
-      <h2>2. What a backup contains</h2>
+      <h2 id="s2">2. What a backup contains</h2>
       <ul>
         <li>Employers and clients, jobs, tasks, pay rates and rules, and paydays.</li>
         <li>Working time, planned shifts, and usual hours.</li>
@@ -60,7 +76,7 @@
       </ul>
       <p>A backup does not contain workplaces on the map, other reminder settings, running timers, app lock settings, or the settings of automatic copies. Set them again on a new iPhone.</p>
 
-      <h2>3. Encryption and the password</h2>
+      <h2 id="s3">3. Encryption and the password</h2>
       <p>Every backup file is encrypted on your iPhone with a password you choose. The file name ends in <code>.paywork2backup</code>. The encryption is AES-256-GCM, with a key made from your password by PBKDF2-HMAC-SHA256 with 200,000 iterations.</p>
       <ul>
         <li>When you make a backup yourself, PayWork does not store the password.</li>
@@ -68,30 +84,31 @@
       </ul>
       <p><strong>Write the password down.</strong> Without it, a backup cannot be opened, and we cannot recover it.</p>
 
-      <h2>4. Automatic copies</h2>
+      <h2 id="s4">4. Automatic copies</h2>
       <p>Automatic copies are off until you turn them on. PayWork then makes a copy every day, week, or month, when you open the app. It keeps its last five automatic copies in the chosen folder and does not delete the backups you make yourself.</p>
       <p>A copy in the PayWork folder on your iPhone is lost if the iPhone is lost or the app is deleted. To be safe, choose a folder in iCloud Drive or keep a copy on another device.</p>
 
-      <h2>5. Restore</h2>
+      <h2 id="s5">5. Restore</h2>
       <p>Restore replaces the records in PayWork with those in the backup. Running timers stay. A backup made by an older version may lack newer kinds of records. In that case those records are removed from the iPhone, and PayWork warns you first.</p>
       <p>Before restoring, PayWork saves one copy of your current data on the iPhone. <strong>Undo Restore</strong> brings it back and removes anything you added after the restore. The copy is replaced by the next restore.</p>
       <p>Restore cannot open a backup made by a newer version of PayWork. Update the app first.</p>
 
-      <h2>6. Export</h2>
+      <h2 id="s6">6. Export</h2>
       <p>You can export working time and money as PDF or CSV. These files are not encrypted and are not backups: PayWork cannot restore from them.</p>
 
-      <h2>7. Deleting</h2>
+      <h2 id="s7">7. Deleting</h2>
       <p>Deleted records can usually be brought back only for a short time, with the Undo button that appears after deleting.</p>
       <p><strong>Delete All Transactions</strong> deletes all received payments and all pay statements, including statements that are not paid yet. It does not delete working time, employers and clients, leave, benefits, settings, or backup files.</p>
       <p>Deleting the app removes its records and the PayWork folder with its backups from the iPhone. Copies saved elsewhere stay there. The password of automatic copies may remain in the Keychain, so turn automatic copies off first if you want it removed.</p>
 
-      <h2>8. Import with AI</h2>
+      <h2 id="s8">8. Import with AI</h2>
       <p>PayWork copies instructions that you paste into ChatGPT or another AI service yourself. You then select the <code>.pwimport</code> file it prepared. Selecting a file saves nothing. Records are saved only after you review and confirm them. The AI service’s handling of your documents is outside PayWork’s control.</p>
 
-      <h2>9. Contact</h2>
+      <h2 id="s9">9. Contact</h2>
       <p>Questions: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
       <p>Related pages: <a href="./privacy.html">Privacy Policy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./financial-disclaimer.html">Financial Disclaimer</a> · <a href="../index.html#support">Support</a>.</p>
       <p class="legal-foot">This page describes product behavior. It is not legal advice.</p>
+      </div>
     </div>
   </main>
   <footer class="site-footer">
@@ -102,17 +119,23 @@
           Independent developer.
         </div>
         <div class="footer-end">
-          <nav class="footer-links" aria-label="Footer">
-            <a href="../index.html#apps">Apps</a>
-            <a href="../index.html#support">Support</a>
-            <a href="./privacy.html">Privacy Policy</a>
-            <a href="./terms.html">Terms of Use</a>
-          </nav>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="../index.html#apps">Apps</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#support">Support</a>
+          <a href="../privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="../terms.html">Terms of Use</a>
+        </nav>
+        <nav class="footer-social" aria-label="AviLab on the web">
+          <a href="https://www.youtube.com/@avi_ca" target="_blank" rel="noopener noreferrer" aria-label="AviLab on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3.05 3.05 0 0 0-2.15-2.16C19.4 3.7 12 3.7 12 3.7s-7.4 0-9.35.34A3.05 3.05 0 0 0 .5 6.2 32.4 32.4 0 0 0 0 12a32.4 32.4 0 0 0 .5 5.8 3.05 3.05 0 0 0 2.15 2.16C4.6 20.3 12 20.3 12 20.3s7.4 0 9.35-.34A3.05 3.05 0 0 0 23.5 17.8 32.4 32.4 0 0 0 24 12a32.4 32.4 0 0 0-.5-5.8zM9.75 15.57V8.43L15.84 12l-6.09 3.57z"/></svg></a>
+          <a href="https://www.reddit.com/r/AviLab/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on Reddit" title="Reddit"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.5 3.2a1.1 1.1 0 0 0-.2 2.18c1.52.16 2.67.7 3.38 1.18a3.62 3.62 0 0 1 4.9 1.18 3.6 3.6 0 0 1-1.55 5.3c.08.44.12.9.12 1.36 0 3.54-3.85 6.4-8.6 6.4s-8.6-2.86-8.6-6.4c0-.46.04-.92.12-1.36A3.6 3.6 0 0 1 2.52 7.74a3.62 3.62 0 0 1 4.9-1.18c.71-.48 1.86-1.02 3.38-1.18a1.1 1.1 0 1 0 .9-2.18h.01zm-5.23 9.05a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zm5.46 0a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9zM8.7 16.5a.9.9 0 0 0 .08 1.27 4.7 4.7 0 0 0 6.44 0 .9.9 0 1 0-1.2-1.35 2.9 2.9 0 0 1-4.04 0 .9.9 0 0 0-1.28.08z"/></svg></a>
+          <a href="https://www.linkedin.com/company/aviappslabs/" target="_blank" rel="noopener noreferrer" aria-label="AviLab on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.2 8.48h4.6V23H.2V8.48zM8.14 8.48h4.4v1.98h.06c.61-1.16 2.11-2.38 4.35-2.38 4.65 0 5.5 3.06 5.5 7.04V23h-4.6v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.8V23H8.14V8.48z"/></svg></a>
+        </nav>
         </div>
-        <p class="copyright">© 2026 AviLab. All rights reserved.</p>
       </div>
+      <p class="copyright">© 2026 AviLab. All rights reserved.</p>
     </div>
   </footer>
-  <script src="../script.js?v=13" defer></script>
+  <script src="../script.js?v=14" defer></script>
 </body>
 </html>

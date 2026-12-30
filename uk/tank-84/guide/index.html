@@ -30,8 +30,9 @@
   <meta name="theme-color" content="#0c0d0f">
   <meta name="color-scheme" content="dark">
 
-  <link rel="stylesheet" href="../../../styles.css?v=32">
-  <link rel="stylesheet" href="../../../assets/apps/tank-84/guide/guide.css?v=4">
+  <link rel="stylesheet" href="../../../styles.css?v=33">
+  <link rel="stylesheet" href="../../../worlds.css?v=5">
+  <link rel="stylesheet" href="../../../assets/apps/tank-84/guide/guide.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -60,9 +61,8 @@
   }
   </script>
 </head>
-<body class="guide-page">
+<body class="guide-page worlds">
   <a class="skip-link" href="#main">Перейти до змісту</a>
-  <div class="guide-backdrop" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -84,18 +84,20 @@
     </div>
   </header>
 
-  <main id="main">
-    <div class="guide-wrap">
-      <header class="guide-hero">
-        <h1 class="guide-hero-mark">TANK ’84</h1>
-        <p class="guide-hero-line">Польовий гід ангару — правила, танки та бонуси.</p>
-        <div class="guide-cta-row">
-          <a class="guide-store" href="https://apps.apple.com/app/tank-84/id6806829139?pt=129056804&amp;ct=website&amp;mt=8">
-            <img src="../../../assets/badges/app-store.svg" width="156" height="52" alt="Завантажити TANK '84 в App Store">
-          </a>
-          <a class="guide-btn" href="../">Сторінка продукту</a>
+  <main id="main" class="page world-tank">
+    <section class="page-hero guide-hero">
+      <div class="wrap">
+        <a class="page-back" href="../"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M10.2 2.3 4.5 8l5.7 5.7 1.1-1.1L6.7 8l4.6-4.6z"/></svg>Сторінка продукту</a>
+        <p class="world-mark"><img src="../../../assets/apps/tank-84/icon.webp" width="64" height="64" alt=""><span>Гід по грі</span></p>
+        <h1>TANK ’84</h1>
+        <p class="world-text">Польовий гід ангару — правила, танки та бонуси.</p>
+        <div class="world-actions">
+          <a class="store-badge" href="https://apps.apple.com/app/tank-84/id6806829139?pt=129056804&amp;ct=website&amp;mt=8"><img src="../../../assets/badges/app-store.svg" width="156" height="52" alt="Завантажити TANK '84 в App Store"></a>
         </div>
-      </header>
+      </div>
+    </section>
+    <div class="wrap guide-wrap">
+      
 
       <div class="guide-prose">
         <p>TANK ’84 — оригінальна альбомна аркада для iPhone та iPad. Ви керуєте танком, тримаєте ангар і бережете щит штабу внизу поля.</p>
@@ -319,7 +321,7 @@
       <p class="copyright">© 2026 AviLab. Усі права захищено.</p>
     </div>
   </footer>
-  <script src="../../../script.js?v=13" defer></script>
+  <script src="../../../script.js?v=14" defer></script>
   <script>
     (function () {
       function isSpriteTarget(el) {

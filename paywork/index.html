@@ -38,7 +38,8 @@
   <meta name="theme-color" content="#0c0d0f">
   <meta name="color-scheme" content="dark">
 
-  <link rel="stylesheet" href="../styles.css?v=32">
+  <link rel="stylesheet" href="../styles.css?v=33">
+  <link rel="stylesheet" href="../worlds.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -80,7 +81,7 @@
   }
   </script>
 </head>
-<body>
+<body class="worlds">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -103,88 +104,94 @@
     </div>
   </header>
 
-  <main id="main">
-    <section class="product-hero">
-      <div class="wrap product-hero-grid is-solo">
-        <div>
-          <div class="icon-row">
-            <div class="app-icon app-icon-lg">
-              <img src="../assets/apps/paywork/icon.webp" width="1024" height="1024" alt="PayWork app icon">
-            </div>
-            <div class="app-meta">
-              <span class="chip">Finance · Work and Money</span>
-              <span class="chip chip-build">In development</span>
-            </div>
+  <main id="main" class="page world-pay">
+    <section class="page-hero">
+      <div class="wrap">
+        <a class="page-back" href="../index.html#paywork"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M10.2 2.3 4.5 8l5.7 5.7 1.1-1.1L6.7 8l4.6-4.6z"/></svg>All apps</a>
+        <div class="world-grid">
+          <div class="world-copy">
+            <p class="world-mark"><img src="../assets/apps/paywork/icon.webp" width="64" height="64" alt=""><span>Finance · Work and Money</span><span class="page-status">In development</span></p>
+            <h1><span class="page-name">PayWork — Work Hours and Pay</span> Hours in.<br>Money in.<br>All clear.</h1>
+            <p class="world-text">Your work and your money in one place.</p>
+            <p class="world-note">PayWork is an iPhone app for your working hours and the money you receive for them. It helps you see what you earned, what arrived, and whether the two agree. It is not a bank, payroll provider, or financial institution.</p>
+            <p class="page-by">By Andrii Ihnatkin · AviLab</p>
           </div>
-          <p class="eyebrow">By Andrii Ihnatkin · AviLab</p>
-          <h1>PayWork — Work Hours and Pay</h1>
-          <p class="app-lede">Your work and your money in one place.</p>
-          <p class="product-seo-lead">PayWork is an iPhone app for your working hours and the money you receive for them. It helps you see what you earned, what arrived, and whether the two agree. It is not a bank, payroll provider, or financial institution.</p>
-          <div class="app-actions">
-            <a class="btn btn-ghost" href="../index.html">Back to AviLab</a>
+          <div class="world-stage">
+            <img class="page-icon-art" src="../assets/apps/paywork/icon.webp" width="256" height="256" alt="">
           </div>
         </div>
       </div>
     </section>
 
-    <div class="wrap product-body">
-      <section class="product-block" id="time" data-reveal>
-        <h2>Working time</h2>
-        <p>Start and stop a timer, or enter a shift later. Breaks, overtime, and extra pay follow the rules you set. Earlier entries keep the rate of their day.</p>
-      </section>
+    <section class="page-section">
+      <div class="wrap">
+        <div class="page-cards">
+          <article class="page-card is-wide" id="time" data-reveal>
+            <h2>Working time</h2>
+            <p>Start and stop a timer, or enter a shift later. Breaks, overtime, and extra pay follow the rules you set. Earlier entries keep the rate of their day.</p>
+          </article>
+          <article class="page-card is-wide" id="plans" data-reveal>
+            <h2>Planned shifts</h2>
+            <p>Write down the shifts ahead. After the work, PayWork asks if it was so, and only then counts the hours.</p>
+          </article>
+          <article class="page-card" id="records" data-reveal>
+            <h2>Money you received</h2>
+            <p>Calculated earnings never become income by themselves. PayWork records money when you say that it arrived, with the amount you enter.</p>
+          </article>
+          <article class="page-card" id="statements" data-reveal>
+            <h2>Pay statements</h2>
+            <p>Keep take-home, gross, and deductions, or fill them in from a photo or PDF read on your iPhone. PayWork compares the statement with your hours. Received money is counted once.</p>
+          </article>
+          <article class="page-card" id="employers" data-reveal>
+            <h2>Employers and clients</h2>
+            <p>Each one has its own rates, payday, jobs, and history. PayWork suits one employer, several, or your own clients.</p>
+          </article>
+          <article class="page-card is-wide" id="leave" data-reveal>
+            <h2>Vacation, sick leave, and benefits</h2>
+            <p>See what is used and what is left, by the rules you enter.</p>
+          </article>
+          <article class="page-card is-wide" id="widgets" data-reveal>
+            <h2>Widgets and Lock Screen</h2>
+            <p>Start and stop work, see the week, the next shift, and the next payday without opening the app.</p>
+          </article>
+          <article class="page-card is-wide" id="storage" data-reveal>
+            <h2>Your data</h2>
+            <p>Records stay on your iPhone. There is no account, no advertising, and no tracking. Backups are encrypted with your password, and you can export to PDF and CSV.</p>
+            <p>No backup is a guarantee against loss. Data &amp; Backup Information explains the limits.</p>
+          </article>
+          <article class="page-card is-wide" id="legal" data-reveal>
+            <h2>Privacy &amp; Legal</h2>
+            <p>These published pages describe PayWork privacy, terms, financial limits, and data handling.</p>
+            <ul>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
+              <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section class="product-block" id="plans" data-reveal>
-        <h2>Planned shifts</h2>
-        <p>Write down the shifts ahead. After the work, PayWork asks if it was so, and only then counts the hours.</p>
-      </section>
-
-      <section class="product-block" id="records" data-reveal>
-        <h2>Money you received</h2>
-        <p>Calculated earnings never become income by themselves. PayWork records money when you say that it arrived, with the amount you enter.</p>
-      </section>
-
-      <section class="product-block" id="statements" data-reveal>
-        <h2>Pay statements</h2>
-        <p>Keep take-home, gross, and deductions, or fill them in from a photo or PDF read on your iPhone. PayWork compares the statement with your hours. Received money is counted once.</p>
-      </section>
-
-      <section class="product-block" id="employers" data-reveal>
-        <h2>Employers and clients</h2>
-        <p>Each one has its own rates, payday, jobs, and history. PayWork suits one employer, several, or your own clients.</p>
-      </section>
-
-      <section class="product-block" id="leave" data-reveal>
-        <h2>Vacation, sick leave, and benefits</h2>
-        <p>See what is used and what is left, by the rules you enter.</p>
-      </section>
-
-      <section class="product-block" id="widgets" data-reveal>
-        <h2>Widgets and Lock Screen</h2>
-        <p>Start and stop work, see the week, the next shift, and the next payday without opening the app.</p>
-      </section>
-
-      <section class="product-block" id="storage" data-reveal>
-        <h2>Your data</h2>
-        <p>Records stay on your iPhone. There is no account, no advertising, and no tracking. Backups are encrypted with your password, and you can export to PDF and CSV.</p>
-        <p>No backup is a guarantee against loss. Data &amp; Backup Information explains the limits.</p>
-      </section>
-
-      <section class="product-block" id="availability" data-reveal>
+    <section class="page-cta" id="availability">
+      <div class="wrap">
         <h2>Availability</h2>
         <p>PayWork is in development. This page does not offer a download.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="product-block" id="legal" data-reveal>
-        <h2>Privacy &amp; Legal</h2>
-        <p>These published pages describe PayWork privacy, terms, financial limits, and data handling.</p>
-        <ul>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/privacy.html">Privacy Policy</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/terms.html">Terms of Use</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/financial-disclaimer.html">Financial Disclaimer</a></li>
-          <li><a href="https://avi-ca.github.io/avilab/paywork/data-backup.html">Data &amp; Backup Information</a></li>
+    <section class="page-more" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title">More from AviLab</h2>
+        <ul class="w-shelf">
+          <li><a href="../car-wallet/"><img src="../assets/apps/car-wallet/icon.webp" width="108" height="108" alt="" loading="lazy">Car Wallet</a></li>
+          <li><a href="../supka/"><img src="../assets/apps/supka/icon.webp" width="108" height="108" alt="" loading="lazy">SUPKA</a></li>
+          <li><a href="../sea-battle/"><img src="../assets/apps/sea-battle/icon.webp" width="108" height="108" alt="" loading="lazy">Sea Battle</a></li>
+          <li><a href="../tank-84/"><img src="../assets/apps/tank-84/icon.webp" width="108" height="108" alt="" loading="lazy">TANK '84</a></li>
+          <li><a href="../ohsteps/"><img src="../assets/apps/ohsteps/icon.webp" width="108" height="108" alt="" loading="lazy">OhSteps</a></li>
         </ul>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -213,6 +220,6 @@
     </div>
   </footer>
 
-  <script src="../script.js?v=13" defer></script>
+  <script src="../script.js?v=14" defer></script>
 </body>
 </html>

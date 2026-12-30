@@ -26,8 +26,6 @@
     history.scrollRestoration = "manual";
   }
 
-  const locksOnLoad = !document.body.classList.contains("worlds");
-
   const hasHash = Boolean(location.hash && location.hash.length > 1);
 
   const forceTop = () => {
@@ -54,24 +52,6 @@
     }
     forceTop();
   };
-
-  let pinTop = !hasHash && locksOnLoad;
-  const pinIfNeeded = () => {
-    if (pinTop) forceTop();
-  };
-  const stopPin = () => {
-    pinTop = false;
-  };
-  window.addEventListener("scroll", pinIfNeeded, { passive: true });
-  window.addEventListener("wheel", stopPin, { passive: true, once: true });
-  window.addEventListener("touchmove", stopPin, { passive: true, once: true });
-  document.addEventListener(
-    "click",
-    (event) => {
-      if (event.target.closest('a[href^="#"]')) stopPin();
-    },
-    true
-  );
 
   scrollToHashOrTop();
 
@@ -436,99 +416,7 @@
     }
   });
 
-  const pendingCarousels = [];
-
-  document.querySelectorAll("[data-carousel]").forEach((root) => {
-    const slides = [...root.querySelectorAll(".shot-slide")];
-    const dotsWrap = root.querySelector(".shot-dots");
-    const prev = root.querySelector("[data-prev]");
-    const next = root.querySelector("[data-next]");
-    const frame = root.querySelector(".shot-frame");
-    if (!slides.length || !dotsWrap) return;
-
-    let index = Math.max(
-      0,
-      slides.findIndex((slide) => slide.classList.contains("is-active"))
-    );
-    let swiped = false;
-
-    const dots = slides.map((_, i) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "shot-dot";
-      btn.setAttribute("role", "tab");
-      btn.setAttribute("aria-label", `${i + 1} / ${slides.length}`);
-      btn.addEventListener("click", () => go(i));
-      dotsWrap.append(btn);
-      return btn;
-    });
-
-    const go = (i) => {
-      index = (i + slides.length) % slides.length;
-      slides.forEach((slide, n) => {
-        const on = n === index;
-        slide.classList.toggle("is-active", on);
-        slide.setAttribute("aria-hidden", on ? "false" : "true");
-      });
-      dots.forEach((dot, n) => {
-        dot.setAttribute("aria-selected", n === index ? "true" : "false");
-      });
-      return slides[index].querySelector("img");
-    };
-
-    const api = {
-      getIndex: () => index,
-      count: slides.length,
-      go,
-      imgAt: (i) => slides[(i + slides.length) % slides.length].querySelector("img"),
-    };
-
-    go(index);
-    pendingCarousels.push(root);
-    prev?.addEventListener("click", () => go(index - 1));
-    next?.addEventListener("click", () => go(index + 1));
-
-    root.addEventListener("keydown", (event) => {
-      if (sheet) return;
-      if (event.key === "ArrowLeft") {
-        event.preventDefault();
-        go(index - 1);
-      }
-      if (event.key === "ArrowRight") {
-        event.preventDefault();
-        go(index + 1);
-      }
-    });
-
-    if (frame) {
-      let start = null;
-      frame.addEventListener("pointerdown", (event) => {
-        start = { x: event.clientX, y: event.clientY };
-        swiped = false;
-      });
-      frame.addEventListener("pointerup", (event) => {
-        if (!start) return;
-        const dx = event.clientX - start.x;
-        const dy = event.clientY - start.y;
-        start = null;
-        if (Math.hypot(dx, dy) > 12) swiped = true;
-        if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy)) return;
-        if (reduce) return;
-        go(index + (dx < 0 ? 1 : -1));
-      });
-      frame.addEventListener("pointercancel", () => {
-        start = null;
-      });
-      frame.addEventListener("click", (event) => {
-        if (swiped) return;
-        const img = event.target.closest("img");
-        if (!img) return;
-        openSheet(img, api);
-      });
-    }
-  });
-
-  // Home page screenshot rails: native scrolling, plus arrows, counter and zoom.
+  // Screenshot rails: native scrolling, plus arrows, counter and zoom.
   document.querySelectorAll("[data-rail]").forEach((root) => {
     const rail = root.querySelector(".w-rail");
     const items = [...rail.children];
@@ -633,15 +521,11 @@
   });
 
   const finishBoot = () => {
-    pendingCarousels.forEach((root) => root.classList.add("is-ready"));
     scrollToHashOrTop();
     requestAnimationFrame(() => {
       scrollToHashOrTop();
-      document.documentElement.classList.remove("is-booting");
-      document.documentElement.style.removeProperty("overflow");
       requestAnimationFrame(() => {
         scrollToHashOrTop();
-        pinTop = false;
         document.documentElement.classList.add("is-scroll-ready");
       });
     });

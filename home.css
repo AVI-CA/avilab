@@ -90,6 +90,12 @@
   align-items: center;
 }
 
+@media (min-width: 901px) {
+  .world.is-flipped .world-grid {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  }
+}
+
 .world.is-flipped .world-copy {
   order: 2;
 }

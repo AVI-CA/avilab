@@ -26,8 +26,11 @@
     history.scrollRestoration = "manual";
   }
 
-  document.documentElement.classList.add("is-booting");
-  document.documentElement.style.overflow = "hidden";
+  const locksOnLoad = !document.body.classList.contains("worlds");
+  if (locksOnLoad) {
+    document.documentElement.classList.add("is-booting");
+    document.documentElement.style.overflow = "hidden";
+  }
 
   const hasHash = Boolean(location.hash && location.hash.length > 1);
 
@@ -49,7 +52,7 @@
     forceTop();
   };
 
-  let pinTop = !hasHash;
+  let pinTop = !hasHash && locksOnLoad;
   const pinIfNeeded = () => {
     if (pinTop) forceTop();
   };
@@ -80,6 +83,31 @@
 
   const nav = document.querySelector(".nav-links");
   if (nav) {
+    const tools = nav.closest(".header-tools");
+    if (tools) {
+      const uk = document.documentElement.lang === "uk";
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "nav-toggle";
+      toggle.setAttribute("aria-label", uk ? "Меню" : "Menu");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.innerHTML =
+        '<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 7h16M3 15h16"/></svg>';
+      const setOpen = (open) => {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+      };
+      toggle.addEventListener("click", () => setOpen(!nav.classList.contains("is-open")));
+      nav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) setOpen(false);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setOpen(false);
+      });
+      tools.append(toggle);
+      document.documentElement.classList.add("has-nav-toggle");
+    }
+
     const links = [...nav.querySelectorAll('a[href^="#"]')];
     const byId = new Map(
       links

@@ -8,7 +8,7 @@
   --bg-header: rgba(12, 13, 15, 0.72);
   --text: #f1f1eb;
   --text-muted: #9b9c96;
-  --text-faint: #6e6f6a;
+  --text-faint: #85867f;
   --line: rgba(241, 241, 235, 0.1);
   --line-strong: rgba(241, 241, 235, 0.16);
   --accent: #c9e86a;
@@ -1787,5 +1787,58 @@ body.is-sheet-open {
 
   .shot-slide {
     transition: none;
+  }
+}
+
+/* Phone header: one row, menu behind a button (added by script.js)
+   -------------------------------------------------- */
+
+.nav-toggle {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .has-nav-toggle .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .has-nav-toggle .header-tools {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .has-nav-toggle .nav-toggle {
+    display: grid;
+    place-items: center;
+    order: 3;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    color: var(--text);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .has-nav-toggle .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 20px 16px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .has-nav-toggle .nav-links.is-open {
+    display: flex;
+  }
+
+  .has-nav-toggle .nav-links a {
+    padding: 12px 0;
+    font-size: 17px;
   }
 }

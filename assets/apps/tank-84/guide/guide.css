@@ -96,6 +96,7 @@ body.guide-page .site-footer {
 }
 
 .guide-hero-mark {
+  font-weight: 400;
   display: block;
   margin: 0 0 0.85rem;
   color: var(--guide-gold);

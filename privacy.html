@@ -67,7 +67,7 @@
       <div class="wrap">
         <p class="w-kicker">Legal</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Last updated: 31 December 2026</p>
+        <p class="legal-meta">Last updated: 1 January 2027</p>
       </div>
     </header>
     <div class="wrap legal-layout">
@@ -95,7 +95,7 @@
       </nav>
       <div class="legal-body">
       <p>This policy explains how <strong>Andrii Ihnatkin, an individual operating under the AviLab brand</strong> (“we”, “us”), handles information. This policy covers the website and the AviLab applications named below. The operator is based in Ontario, Canada. AviLab is a brand name, not a corporation or separate legal entity. Contact: <a href="mailto:avi.apps.labs@gmail.com">avi.apps.labs@gmail.com</a>.</p>
-      <p>It is written from the products as they actually work: Car Wallet, Sea Battle, SUPKA, and TANK '84 on the App Store, and OhSteps for Apple Watch. We do not sell personal information. We do not run ads in AviLab apps. PayWork is also covered by this policy.</p>
+      <p>It is written from the products as they actually work: Car Wallet, Sea Battle, SUPKA, and TANK '84 on the App Store, and OhSteps for iPhone, iPad, and Apple Watch. We do not sell personal information. We do not run ads in AviLab apps. PayWork is also covered by this policy.</p>
       <p class="legal-note">If an app has its own privacy page, that page and Apple’s privacy nutrition labels for the listing are the most specific description for that product. This page covers the same practices in one place. PayWork’s most specific description is its product privacy page: <a href="./paywork/privacy.html">paywork/privacy.html</a>.</p>
 
       <h2 id="who">1. Who we are</h2>
@@ -109,7 +109,7 @@
         <li><strong>Sea Battle</strong> (Sea Battle: Local Wireless) for iPhone and iPad;</li>
         <li><strong>TANK '84</strong> for iPhone and iPad (landscape), including features of the released version;</li>
         <li><strong>SUPKA</strong> for iPhone and Apple Watch, including features of the released version;</li>
-        <li><strong>OhSteps</strong> for Apple Watch;</li>
+        <li><strong>OhSteps</strong> for iPhone, iPad, and Apple Watch;</li>
         <li><strong>PayWork</strong>.</li>
       </ul>
       <p>It does not cover Apple’s own products (App Store, Game Center, iCloud, Health, Maps, Weather) except to say when an AviLab app uses them. Those services are governed by Apple’s terms and privacy policy.</p>
@@ -235,8 +235,8 @@
       <p>These features do <strong>not</strong> call 911 or emergency services, and the application does not itself contact emergency services. They do not stream live location to a server controlled by the operator. If you save a contact (name and number you type yourself — the app does not read your address book) and you use SOS or a Liveguard share, the application opens the Messages composer or the system share sheet with prepared information, including a Maps pin and a short status. The application does not automatically send or deliver an SMS or emergency message. If you turned on a Liveguard option, the application may open that composer or share sheet at session start or finish; it still does not send the message itself.</p>
 
       <h2 id="ohsteps">9. OhSteps</h2>
-      <p class="legal-status">For Apple Watch</p>
-      <p>OhSteps is an Apple Watch app that displays your daily progress toward step and walking-distance goals.</p>
+      <p class="legal-status">For iPhone, iPad, and Apple Watch</p>
+      <p>OhSteps is an app for iPhone, iPad, and Apple Watch that displays your daily progress toward step and walking-distance goals. On iPhone and iPad it also shows statistics for past days. Its widgets appear on the Apple Watch face and on the Home Screen and Lock Screen of iPhone and iPad.</p>
 
       <h3>HealthKit and Apple Health</h3>
       <p>With your permission, OhSteps reads the following data from Apple Health through Apple’s HealthKit framework:</p>
@@ -244,7 +244,7 @@
         <li>Step Count</li>
         <li>Walking + Running Distance</li>
       </ul>
-      <p>OhSteps uses this information to display your daily progress. It does not create or write workouts, step samples, or walking-distance samples to Apple Health.</p>
+      <p>OhSteps uses this information to display your daily progress and, on iPhone and iPad, your statistics. It does not create or write workouts, step samples, or walking-distance samples to Apple Health.</p>
       <p>OhSteps does not independently measure or count your steps. It reads data made available by HealthKit. Depending on your Apple Health configuration, that data may include information recorded by Apple Watch, iPhone, or other apps and devices that contribute data to Apple Health.</p>
       <p>The accuracy, completeness, and availability of the displayed information depend on the data available in Apple Health, your device settings, HealthKit permissions, and Apple’s software.</p>
 
@@ -260,24 +260,47 @@
       <p>These values come from the same Apple Health data listed above and are used only to show your progress. They are replaced with newer values when the app refreshes its data; OhSteps does not build up a longer history.</p>
       <p>This information is stored locally in the app’s on-device storage. OhSteps does not operate its own account system, user database, or cloud service.</p>
 
+      <h3>On your iPhone and iPad</h3>
+      <p>The iPhone and iPad app reads Apple Health on the same device. It stores locally:</p>
+      <ul>
+        <li>up to three recent dates on which you reached your goal, used only to decide when to ask for an App Store rating; Apple shows that request, and we do not learn whether or how you rated;</li>
+        <li>your goals and your choice of distance unit;</li>
+        <li>the latest step and distance totals for the current day;</li>
+        <li>for widgets: step and distance totals for the previous six days and for each hour of the current day, an estimate of your walking pace, and your current goal streak;</li>
+        <li>a history of your goals: for each day you changed a goal, the goal set that day, so that past days are compared with the goal you had then;</li>
+        <li>whether Pro is unlocked on that device and, if you started the free trial, its start date and the latest time OhSteps checked it.</li>
+      </ul>
+      <p>The Statistics screen reads daily step and distance totals from your Apple Health history, going back to the earliest data OhSteps is allowed to read. These totals are calculated and shown on the device while the app is in use. Apart from the widget values listed above, OhSteps does not save its own copy of that history.</p>
+
+      <h3>Between your iPhone and Apple Watch</h3>
+      <p>To keep the same goal on both devices, OhSteps passes your goals, your choice of distance unit, and the time they were last changed between your iPhone and the Apple Watch paired with it. After a purchase or restore on iPhone, it can also ask the watch to check the purchase again. This uses Apple’s WatchConnectivity technology and does not go through servers controlled by the operator.</p>
+      <p>Steps, distances, and other Apple Health data are not part of this exchange. Each device reads Apple Health itself. An iPad does not exchange goals with a watch or an iPhone; its goals are set separately.</p>
+
+      <h3>Notifications</h3>
+      <p>On iPhone and iPad you can turn on notifications about your goal. All of them are off until you turn them on. OhSteps creates them on the device from the Apple Health data described above, without a push server. A notification can show your steps or distance, your goal, how much is left, your walking time estimate, your streak, and the results of the last seven days. Its text and picture stay in Apple’s notification system until the notification is replaced or removed.</p>
+      <p>Depending on your settings, notifications can be visible on the Lock Screen, and iOS can show them on your paired Apple Watch. You can hide their content in the Settings app under Notifications. OhSteps stores which notifications you turned on, the time you chose, and the dates of recent notifications, without steps or distances.</p>
+
+      <h3>Sharing an image</h3>
+      <p>On iPhone and iPad you can create an image of a day’s result. It shows the date, your steps and distance, the share of your goal, and a chart of up to seven days. The image is created on the device and leaves the app only if you send or save it yourself through Apple’s share menu. The person or app you choose then receives it. We do not receive a copy. OhSteps asks for permission to add to your photo library only if you choose to save the image there, and it cannot view your photos.</p>
+
       <h3>Data transmission</h3>
-      <p>OhSteps does not send HealthKit data, step counts, walking-distance measurements, or goal settings to servers controlled by the operator.</p>
+      <p>OhSteps does not send HealthKit data, step counts, walking-distance measurements, goal settings, goal history, or shared images to servers controlled by the operator.</p>
       <p>OhSteps does not use a third-party analytics service, advertising SDK, or tracking SDK.</p>
       <p>We do not sell HealthKit information or use it for advertising, marketing, profiling, or targeted advertising.</p>
 
       <h3>Permissions and your choices</h3>
       <p>HealthKit access is optional and requires your permission.</p>
-      <p>You can manage or revoke OhSteps access through Apple’s Health privacy settings on your paired iPhone or through the relevant Apple Watch settings.</p>
+      <p>You can manage or revoke OhSteps access in the Health app or in the privacy settings on your iPhone or iPad, or through the relevant Apple Watch settings. Access is granted separately on each device.</p>
       <p>If you revoke access, OhSteps may no longer be able to retrieve the corresponding HealthKit information. Some displayed information may become unavailable or stop updating.</p>
-      <p>You can change your daily goals within the app. Distance is shown in kilometers or miles according to your system settings.</p>
+      <p>You can change your daily goals within the app. Distance is shown in kilometers or miles according to your region settings, or in the unit you choose in the iPhone or iPad app.</p>
 
       <h3>Data retention and deletion</h3>
-      <p>OhSteps stores its app-specific settings and the progress data described above locally on the Apple Watch.</p>
-      <p>You can remove the app from your Apple Watch to remove its app-specific local data, subject to Apple’s operating-system and backup behavior.</p>
+      <p>OhSteps stores its app-specific settings and the data described above locally on each device where you use it. Goal history stays on the iPhone or iPad until you remove the app.</p>
+      <p>You can remove the app from a device to remove its app-specific local data from that device, subject to Apple’s operating-system and backup behavior. Data on your other devices stays there until you remove the app from them too.</p>
       <p>Health records managed by Apple Health remain subject to Apple’s own data-management controls. Removing OhSteps does not delete your Apple Health history.</p>
 
       <h3>Apple services</h3>
-      <p>OhSteps uses Apple’s HealthKit and WidgetKit technologies. The app also includes an optional StoreKit lifetime Pro purchase. This page does not state that the product is offered in every App Store territory; availability and price, if the product is offered, depend on the App Store listing. Apple processes Health, device, and App Store information under Apple’s own terms and privacy policies.</p>
+      <p>OhSteps uses Apple’s HealthKit, WidgetKit, and WatchConnectivity technologies. The app also includes an optional StoreKit lifetime Pro purchase, which can be bought or restored on iPhone, iPad, and Apple Watch, and an optional 7-day trial of Pro, which Apple records as a purchase at no charge. Each device checks the purchase with Apple; we do not receive your card number. This page does not state that the product is offered in every App Store territory; availability and price, if the product is offered, depend on the App Store listing. Apple processes Health, device, and App Store information under Apple’s own terms and privacy policies.</p>
       <p>Apple’s services are not operated by the operator.</p>
 
       <h2 id="paywork">PayWork</h2>
